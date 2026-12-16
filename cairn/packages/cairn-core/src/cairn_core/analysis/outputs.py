@@ -11,6 +11,8 @@ from __future__ import annotations
 import csv
 import io
 import json
+import re
+import zlib
 from pathlib import Path
 from typing import Final
 
@@ -31,6 +33,12 @@ MAPPING_CSV: Final = "mapping.csv"
 APPROVED_ONLY: Final = (PACK_XLSX, PACK_PDF, MAPPING_CSV)
 
 
+_PDF_STREAM: Final = re.compile(rb"stream\r?\n(.*?)\r?\nendstream", re.DOTALL)
+_PDF_VARIES: Final = re.compile(
+    rb"/Length \d+|/ID \[[^\]]*\]|\nxref\n.*?(?=trailer)|startxref\s+\d+", re.DOTALL
+)
+
+
 def results_json(result: RunResult) -> bytes:
     text = json.dumps(results_document(result), sort_keys=True, indent=2, ensure_ascii=False)
     return (text + "\n").encode("utf-8")
@@ -38,7 +46,27 @@ def results_json(result: RunResult) -> bytes:
 
 def output_hash(path: Path) -> str:
     """The hash replay compares for one output file."""
+    if path.suffix == ".pdf":
+        return pdf_hash(path.read_bytes())
     return xlsx_hash(path) if path.suffix == ".xlsx" else sha256(path.read_bytes())
+
+
+def pdf_hash(data: bytes) -> str:
+    """The hash of what a PDF says, not of how it was compressed.
+
+    zlib builds compress the same bytes differently, which also moves every offset, length
+    and the file ID. So streams are hashed unpacked, and those figures are left out.
+    """
+    parts = _PDF_STREAM.split(data)
+    for at, part in enumerate(parts):
+        if at % 2:
+            try:
+                parts[at] = zlib.decompress(part)
+            except zlib.error:
+                continue
+        else:
+            parts[at] = _PDF_VARIES.sub(b"", part)
+    return sha256(b"".join(parts))
 
 
 def mapping_csv(result: RunResult) -> bytes:
