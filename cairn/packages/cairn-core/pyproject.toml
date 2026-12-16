@@ -1,0 +1,22 @@
+[project]
+name = "cairn-core"
+version = "0.1.0"
+description = "Budget variance analysis: validation, mapping, statements and the report."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "cairn-calc",
+    "cairn-adapters",
+    "openpyxl>=3.1",
+    "fpdf2>=2.7",
+]
+
+[project.scripts]
+cairn = "cairn_core.cli:main"
+
+[tool.uv.sources]
+cairn-calc = { workspace = true }
+cairn-adapters = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12"]
+build-backend = "uv_build"

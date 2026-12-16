@@ -1,0 +1,34 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: cairn
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        with:
+          enable-cache: true
+      - run: uv python install 3.12
+      - run: uv sync --all-packages --locked
+      - name: Lint
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: Types
+        run: uv run mypy
+      - name: Layer contracts
+        run: uv run lint-imports
+      - name: Vulnerability scan
+        run: uv export --all-packages --no-emit-workspace --no-hashes --format requirements-txt -o requirements-audit.txt && uvx pip-audit -r requirements-audit.txt --no-deps --disable-pip
+      - name: Tests, with the 95% calc gate
+        run: >
+          uv run pytest
+          --cov=cairn_calc --cov=cairn_adapters --cov=cairn_core --cov-report=term-missing
+      - name: cairn-calc coverage gate
+        run: uv run coverage report --include="*/cairn_calc/*" --fail-under=95

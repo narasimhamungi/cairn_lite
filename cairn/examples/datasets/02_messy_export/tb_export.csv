@@ -1,0 +1,150 @@
+Month,A/C,Description,Balance
+Opening,00300,Fixtures & fittings - cost,"£24,000.00"
+Opening,00310,F&F - accum depn,"(9,000.00)"
+Opening,11000,Debtors control,"31,000.00"
+Opening,11500,Prepayments,"2,400.00"
+Opening,12000,Main bank current a/c,"14,000.00"
+Opening,21000,Creditors control,"(15,000.00)"
+Opening,21500,Accruals,"(3,200.00)"
+Opening,22000,VAT control,"(£5,100.00)"
+Opening,22100,PAYE/NI control,"(2,900.00)"
+Opening,30000,Share cap,(100.00)
+Opening,32000,Ret. earnings b/f,"(36,100.00)"
+Apr-26,00310,F&F - accum depn,(500.00)
+Apr-26,11000,Debtors control,225.60
+Apr-26,11500,Prepayments,(429.99)
+Apr-26,12000,Main bank current a/c,"£9,570.07"
+Apr-26,21000,Creditors control,(671.72)
+Apr-26,21500,Accruals,143.21
+Apr-26,22000,VAT control,(703.82)
+Apr-26,22100,PAYE/NI control,(709.30)
+Apr-26,40100,Sales - consultancy,"(22,353.19)"
+Apr-26,40200,Product sales UK,"(9,615.99)"
+Apr-26,40900,Disc allowed,£328.65
+Apr-26,50100,Purch - raw mats,"4,292.51"
+Apr-26,50500,Carr. inwards,359.80
+Apr-26,70100,Salaries & wages,"13,614.00"
+Apr-26,70150,Ers NIC,"1,231.24"
+Apr-26,71000,Office rent,"1,887.21"
+Apr-26,72000,Light & heat,268.94
+Apr-26,73000,Adv & promo,£879.13
+Apr-26,75000,Tel & bband,274.55
+Apr-26,75500,Software subs,777.87
+Apr-26,76000,Prof fees,569.57
+Apr-26,78000,Depn - F&F,500.00
+Apr-26,79000,Bank chgs,61.66
+May-26,00310,F&F - accum depn,(500.00)
+May-26,11000,Debtors control,(£128.64)
+May-26,11500,Prepayments,(79.24)
+May-26,12000,Main bank current a/c,"12,318.07"
+May-26,21000,Creditors control,8.25
+May-26,21500,Accruals,306.45
+May-26,22000,VAT control,"(1,174.51)"
+May-26,22100,PAYE/NI control,106.00
+May-26,40100,Sales - consultancy,"(£24,879.83)"
+May-26,40200,Product sales UK,"(8,850.03)"
+May-26,40900,Disc allowed,325.26
+May-26,50100,Purch - raw mats,"3,643.15"
+May-26,50500,Carr. inwards,336.98
+May-26,70100,Salaries & wages,"11,732.60"
+May-26,70150,Ers NIC,"1,339.49"
+May-26,71000,Office rent,"£2,116.38"
+May-26,72000,Light & heat,318.12
+May-26,73000,Adv & promo,845.83
+May-26,75000,Tel & bband,279.37
+May-26,75500,Software subs,749.21
+May-26,76000,Prof fees,632.45
+May-26,78000,Depn - F&F,500.00
+May-26,79000,Bank chgs,£54.64
+Jun-26,00310,F&F - accum depn,(500.00)
+Jun-26,11000,Debtors control,"1,536.63"
+Jun-26,11500,Prepayments,(26.85)
+Jun-26,12000,Main bank current a/c,"11,336.68"
+Jun-26,21000,Creditors control,(460.09)
+Jun-26,21500,Accruals,(211.31)
+Jun-26,22000,VAT control,(£313.85)
+Jun-26,22100,PAYE/NI control,579.97
+Jun-26,40100,Sales - consultancy,"(28,651.45)"
+Jun-26,40200,Product sales UK,"(9,351.45)"
+Jun-26,40900,Disc allowed,306.98
+Jun-26,50100,Purch - raw mats,"4,465.41"
+Jun-26,50500,Carr. inwards,373.78
+Jun-26,70100,Salaries & wages,"£13,962.29"
+Jun-26,70150,Ers NIC,"1,305.42"
+Jun-26,71000,Office rent,"2,153.83"
+Jun-26,72000,Light & heat,323.66
+Jun-26,73000,Adv & promo,971.62
+Jun-26,75000,Tel & bband,270.93
+Jun-26,75500,Software subs,760.18
+Jun-26,76000,Prof fees,£594.12
+Jun-26,78000,Depn - F&F,500.00
+Jun-26,79000,Bank chgs,73.50
+Jul-26,00310,F&F - accum depn,(500.00)
+Jul-26,11000,Debtors control,(268.26)
+Jul-26,11500,Prepayments,(27.31)
+Jul-26,12000,Main bank current a/c,"14,165.44"
+Jul-26,21000,Creditors control,"£3,058.69"
+Jul-26,21500,Accruals,(281.81)
+Jul-26,22000,VAT control,"(1,289.62)"
+Jul-26,22100,PAYE/NI control,534.00
+Jul-26,40100,Sales - consultancy,"(27,306.64)"
+Jul-26,40200,Product sales UK,"(9,189.75)"
+Jul-26,40900,Disc allowed,297.52
+Jul-26,50100,Purch - raw mats,"£4,403.00"
+Jul-26,50500,Carr. inwards,293.39
+Jul-26,70100,Salaries & wages,"9,417.74"
+Jul-26,70150,Ers NIC,"1,239.57"
+Jul-26,71000,Office rent,"2,145.12"
+Jul-26,72000,Light & heat,305.92
+Jul-26,73000,Adv & promo,815.31
+Jul-26,75000,Tel & bband,£268.03
+Jul-26,75500,Software subs,754.67
+Jul-26,76000,Prof fees,608.69
+Jul-26,78000,Depn - F&F,500.00
+Jul-26,79000,Bank chgs,56.30
+Aug-26,00310,F&F - accum depn,(500.00)
+Aug-26,11000,Debtors control,"1,653.80"
+Aug-26,11500,Prepayments,£26.97
+Aug-26,12000,Main bank current a/c,"11,296.76"
+Aug-26,21000,Creditors control,(790.19)
+Aug-26,21500,Accruals,(362.34)
+Aug-26,22000,VAT control,(110.06)
+Aug-26,22100,PAYE/NI control,(42.21)
+Aug-26,40100,Sales - consultancy,"(24,780.85)"
+Aug-26,40200,Product sales UK,"(£8,405.98)"
+Aug-26,40900,Disc allowed,265.88
+Aug-26,50100,Purch - raw mats,"3,735.59"
+Aug-26,50500,Carr. inwards,341.15
+Aug-26,70100,Salaries & wages,"11,482.68"
+Aug-26,70150,Ers NIC,"1,343.79"
+Aug-26,71000,Office rent,"1,804.87"
+Aug-26,72000,Light & heat,£296.42
+Aug-26,73000,Adv & promo,793.65
+Aug-26,75000,Tel & bband,231.77
+Aug-26,75500,Software subs,574.93
+Aug-26,76000,Prof fees,586.01
+Aug-26,78000,Depn - F&F,500.00
+Aug-26,79000,Bank chgs,57.36
+Sep-26,00310,F&F - accum depn,(£500.00)
+Sep-26,11000,Debtors control,"2,185.82"
+Sep-26,11500,Prepayments,84.58
+Sep-26,12000,Main bank current a/c,"7,674.15"
+Sep-26,21000,Creditors control,53.91
+Sep-26,21500,Accruals,(470.35)
+Sep-26,22000,VAT control,96.37
+Sep-26,22100,PAYE/NI control,(£213.82)
+Sep-26,40100,Sales - consultancy,"(26,307.88)"
+Sep-26,40200,Product sales UK,"(8,796.15)"
+Sep-26,40900,Disc allowed,310.13
+Sep-26,50100,Purch - raw mats,"4,368.09"
+Sep-26,50500,Carr. inwards,331.43
+Sep-26,70100,Salaries & wages,"13,671.24"
+Sep-26,70150,Ers NIC,"£1,498.98"
+Sep-26,71000,Office rent,"2,451.16"
+Sep-26,72000,Light & heat,367.22
+Sep-26,73000,Adv & promo,963.79
+Sep-26,75000,Tel & bband,328.76
+Sep-26,75500,Software subs,761.86
+Sep-26,76000,Prof fees,577.51
+Sep-26,78000,Depn - F&F,£500.00
+Sep-26,79000,Bank chgs,63.20

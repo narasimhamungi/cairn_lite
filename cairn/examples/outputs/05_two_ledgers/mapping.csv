@@ -1,0 +1,18 @@
+ledger,account_code,account_name,line_code
+trading,1200,Bank current account,BS.CA.BANK
+trading,1100,Trade debtors,BS.CA.RECEIVABLES
+trading,2100,Trade creditors,BS.CL.PAYABLES
+trading,3000,Ordinary shares,BS.EQUITY.SHARE_CAPITAL
+trading,3200,Profit and loss reserve,BS.EQUITY.RETAINED
+trading,4000,Sales - products,PL.REV.GOODS
+trading,5000,Materials purchased,PL.COGS.MATERIALS
+trading,7000,Gross wages,PL.STAFF.WAGES
+trading,7100,Rent,PL.PREMISES.RENT
+consulting,1200,Bank current account,BS.CA.BANK
+consulting,1100,Trade debtors,BS.CA.RECEIVABLES
+consulting,3000,Ordinary shares,BS.EQUITY.SHARE_CAPITAL
+consulting,3200,Profit and loss reserve,BS.EQUITY.RETAINED
+consulting,4000,Consultancy fees,PL.REV.SERVICES
+consulting,5000,Subcontractor costs,PL.COGS.SUBCONTRACT
+consulting,7000,Directors salaries,PL.STAFF.DIRECTORS
+consulting,7100,Business rates,PL.PREMISES.RATES

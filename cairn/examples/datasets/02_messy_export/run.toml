@@ -1,0 +1,30 @@
+[company]
+name = "Fernhill Advisory Ltd"
+currency = "GBP"
+
+[periods]
+first = "2026-04"
+reporting = "2026-09"
+
+[materiality]
+variance_amount = "1500"
+variance_percent = "5"
+mapping_amount = "15000"
+
+[review]
+decisions = "decisions.csv"
+prepared_by = "Sam Patel"
+approved_by = "Jo Okafor"
+
+[[actuals]]
+file = "tb_export.csv"
+ledger = "main"
+entity = "MX"
+[actuals.columns]
+account_code = "A/C"
+
+[budget]
+file = "budget.xlsx"
+ledger = "main"
+entity = "MX"
+sheet = "Budget FY27"

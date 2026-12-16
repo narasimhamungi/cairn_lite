@@ -1,0 +1,37 @@
+[company]
+name = "Brightwater Group"
+currency = "GBP"
+
+[periods]
+first = "2026-04"
+reporting = "2026-09"
+
+[materiality]
+variance_amount = "2000"
+variance_percent = "5"
+mapping_amount = "25000"
+
+[review]
+decisions = "decisions.csv"
+prepared_by = "Sam Patel"
+approved_by = "Jo Okafor"
+
+[[actuals]]
+file = "tb_trading.csv"
+ledger = "trading"
+entity = "TRD"
+
+[[actuals]]
+file = "tb_consulting.csv"
+ledger = "consulting"
+entity = "CON"
+
+[[budget]]
+file = "budget_trading.csv"
+ledger = "trading"
+entity = "TRD"
+
+[[budget]]
+file = "budget_consulting.csv"
+ledger = "consulting"
+entity = "CON"

@@ -1,0 +1,11 @@
+ledger,account_code,line_code
+trading,1200,BS.CA.BANK
+trading,3200,BS.EQUITY.RETAINED
+trading,4000,PL.REV.GOODS
+trading,5000,PL.COGS.MATERIALS
+trading,7000,PL.STAFF.WAGES
+consulting,1200,BS.CA.BANK
+consulting,1100,BS.CA.RECEIVABLES
+consulting,4000,PL.REV.SERVICES
+consulting,5000,PL.COGS.SUBCONTRACT
+consulting,7000,PL.STAFF.DIRECTORS

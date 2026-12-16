@@ -1,0 +1,277 @@
+Period,Nominal Code,Account Name,Amount
+2026-04,4000,Sales - products,-42000
+2026-04,4010,Sales - services,-15000
+2026-04,4900,Discounts allowed,600
+2026-04,5000,Materials purchased,18000
+2026-04,5100,Carriage inwards,900
+2026-04,6000,Subcontractor costs,4000
+2026-04,7000,Gross wages,14000
+2026-04,7006,Employers national insurance,1600
+2026-04,7010,Pension contributions,700
+2026-04,7100,Rent,3000
+2026-04,7103,Business rates,800
+2026-04,7200,Electricity,450
+2026-04,7300,Advertising,1200
+2026-04,7400,Travelling,500
+2026-04,7502,Telephone and internet,350
+2026-04,7504,Computer software,600
+2026-04,7600,Legal fees,400
+2026-04,7601,Audit and accountancy fees,500
+2026-04,7700,Insurance,300
+2026-04,7900,Bank charges,80
+2026-04,7903,Loan interest paid,250
+2026-04,8000,Depreciation,900
+2026-04,7605,Consultancy fees,700
+2026-05,4000,Sales - products,-40320
+2026-05,4010,Sales - services,-14400
+2026-05,4900,Discounts allowed,576
+2026-05,5000,Materials purchased,17280
+2026-05,5100,Carriage inwards,864
+2026-05,6000,Subcontractor costs,3840
+2026-05,7000,Gross wages,13440
+2026-05,7006,Employers national insurance,1536
+2026-05,7010,Pension contributions,672
+2026-05,7100,Rent,2880
+2026-05,7103,Business rates,768
+2026-05,7200,Electricity,432
+2026-05,7300,Advertising,1152
+2026-05,7400,Travelling,480
+2026-05,7502,Telephone and internet,336
+2026-05,7504,Computer software,576
+2026-05,7600,Legal fees,384
+2026-05,7601,Audit and accountancy fees,480
+2026-05,7700,Insurance,288
+2026-05,7900,Bank charges,77
+2026-05,7903,Loan interest paid,240
+2026-05,8000,Depreciation,900
+2026-05,7605,Consultancy fees,672
+2026-06,4000,Sales - products,-43680
+2026-06,4010,Sales - services,-15600
+2026-06,4900,Discounts allowed,624
+2026-06,5000,Materials purchased,18720
+2026-06,5100,Carriage inwards,936
+2026-06,6000,Subcontractor costs,4160
+2026-06,7000,Gross wages,14560
+2026-06,7006,Employers national insurance,1664
+2026-06,7010,Pension contributions,728
+2026-06,7100,Rent,3120
+2026-06,7103,Business rates,832
+2026-06,7200,Electricity,468
+2026-06,7300,Advertising,1248
+2026-06,7400,Travelling,520
+2026-06,7502,Telephone and internet,364
+2026-06,7504,Computer software,624
+2026-06,7600,Legal fees,416
+2026-06,7601,Audit and accountancy fees,520
+2026-06,7700,Insurance,312
+2026-06,7900,Bank charges,83
+2026-06,7903,Loan interest paid,260
+2026-06,8000,Depreciation,900
+2026-06,7605,Consultancy fees,728
+2026-07,4000,Sales - products,-38640
+2026-07,4010,Sales - services,-13800
+2026-07,4900,Discounts allowed,552
+2026-07,5000,Materials purchased,16560
+2026-07,5100,Carriage inwards,828
+2026-07,6000,Subcontractor costs,3680
+2026-07,7000,Gross wages,12880
+2026-07,7006,Employers national insurance,1472
+2026-07,7010,Pension contributions,644
+2026-07,7100,Rent,2760
+2026-07,7103,Business rates,736
+2026-07,7200,Electricity,414
+2026-07,7300,Advertising,1104
+2026-07,7400,Travelling,460
+2026-07,7502,Telephone and internet,322
+2026-07,7504,Computer software,552
+2026-07,7600,Legal fees,368
+2026-07,7601,Audit and accountancy fees,460
+2026-07,7700,Insurance,276
+2026-07,7900,Bank charges,74
+2026-07,7903,Loan interest paid,230
+2026-07,8000,Depreciation,900
+2026-07,7605,Consultancy fees,644
+2026-08,4000,Sales - products,-36960
+2026-08,4010,Sales - services,-13200
+2026-08,4900,Discounts allowed,528
+2026-08,5000,Materials purchased,15840
+2026-08,5100,Carriage inwards,792
+2026-08,6000,Subcontractor costs,3520
+2026-08,7000,Gross wages,12320
+2026-08,7006,Employers national insurance,1408
+2026-08,7010,Pension contributions,616
+2026-08,7100,Rent,2640
+2026-08,7103,Business rates,704
+2026-08,7200,Electricity,396
+2026-08,7300,Advertising,1056
+2026-08,7400,Travelling,440
+2026-08,7502,Telephone and internet,308
+2026-08,7504,Computer software,528
+2026-08,7600,Legal fees,352
+2026-08,7601,Audit and accountancy fees,440
+2026-08,7700,Insurance,264
+2026-08,7900,Bank charges,70
+2026-08,7903,Loan interest paid,220
+2026-08,8000,Depreciation,900
+2026-08,7605,Consultancy fees,616
+2026-09,4000,Sales - products,-44520
+2026-09,4010,Sales - services,-15900
+2026-09,4900,Discounts allowed,636
+2026-09,5000,Materials purchased,19080
+2026-09,5100,Carriage inwards,954
+2026-09,6000,Subcontractor costs,4240
+2026-09,7000,Gross wages,14840
+2026-09,7006,Employers national insurance,1696
+2026-09,7010,Pension contributions,742
+2026-09,7100,Rent,3180
+2026-09,7103,Business rates,848
+2026-09,7200,Electricity,477
+2026-09,7300,Advertising,1272
+2026-09,7400,Travelling,530
+2026-09,7502,Telephone and internet,371
+2026-09,7504,Computer software,636
+2026-09,7600,Legal fees,424
+2026-09,7601,Audit and accountancy fees,530
+2026-09,7700,Insurance,318
+2026-09,7900,Bank charges,85
+2026-09,7903,Loan interest paid,265
+2026-09,8000,Depreciation,900
+2026-09,7605,Consultancy fees,742
+2026-10,4000,Sales - products,-46200
+2026-10,4010,Sales - services,-16500
+2026-10,4900,Discounts allowed,660
+2026-10,5000,Materials purchased,19800
+2026-10,5100,Carriage inwards,990
+2026-10,6000,Subcontractor costs,4400
+2026-10,7000,Gross wages,15400
+2026-10,7006,Employers national insurance,1760
+2026-10,7010,Pension contributions,770
+2026-10,7100,Rent,3300
+2026-10,7103,Business rates,880
+2026-10,7200,Electricity,495
+2026-10,7300,Advertising,1320
+2026-10,7400,Travelling,550
+2026-10,7502,Telephone and internet,385
+2026-10,7504,Computer software,660
+2026-10,7600,Legal fees,440
+2026-10,7601,Audit and accountancy fees,550
+2026-10,7700,Insurance,330
+2026-10,7900,Bank charges,88
+2026-10,7903,Loan interest paid,275
+2026-10,8000,Depreciation,900
+2026-10,7605,Consultancy fees,770
+2026-11,4000,Sales - products,-47040
+2026-11,4010,Sales - services,-16800
+2026-11,4900,Discounts allowed,672
+2026-11,5000,Materials purchased,20160
+2026-11,5100,Carriage inwards,1008
+2026-11,6000,Subcontractor costs,4480
+2026-11,7000,Gross wages,15680
+2026-11,7006,Employers national insurance,1792
+2026-11,7010,Pension contributions,784
+2026-11,7100,Rent,3360
+2026-11,7103,Business rates,896
+2026-11,7200,Electricity,504
+2026-11,7300,Advertising,1344
+2026-11,7400,Travelling,560
+2026-11,7502,Telephone and internet,392
+2026-11,7504,Computer software,672
+2026-11,7600,Legal fees,448
+2026-11,7601,Audit and accountancy fees,560
+2026-11,7700,Insurance,336
+2026-11,7900,Bank charges,90
+2026-11,7903,Loan interest paid,280
+2026-11,8000,Depreciation,900
+2026-11,7605,Consultancy fees,784
+2026-12,4000,Sales - products,-37800
+2026-12,4010,Sales - services,-13500
+2026-12,4900,Discounts allowed,540
+2026-12,5000,Materials purchased,16200
+2026-12,5100,Carriage inwards,810
+2026-12,6000,Subcontractor costs,3600
+2026-12,7000,Gross wages,12600
+2026-12,7006,Employers national insurance,1440
+2026-12,7010,Pension contributions,630
+2026-12,7100,Rent,2700
+2026-12,7103,Business rates,720
+2026-12,7200,Electricity,405
+2026-12,7300,Advertising,1080
+2026-12,7400,Travelling,450
+2026-12,7502,Telephone and internet,315
+2026-12,7504,Computer software,540
+2026-12,7600,Legal fees,360
+2026-12,7601,Audit and accountancy fees,450
+2026-12,7700,Insurance,270
+2026-12,7900,Bank charges,72
+2026-12,7903,Loan interest paid,225
+2026-12,8000,Depreciation,900
+2026-12,7605,Consultancy fees,630
+2027-01,4000,Sales - products,-39900
+2027-01,4010,Sales - services,-14250
+2027-01,4900,Discounts allowed,570
+2027-01,5000,Materials purchased,17100
+2027-01,5100,Carriage inwards,855
+2027-01,6000,Subcontractor costs,3800
+2027-01,7000,Gross wages,13300
+2027-01,7006,Employers national insurance,1520
+2027-01,7010,Pension contributions,665
+2027-01,7100,Rent,2850
+2027-01,7103,Business rates,760
+2027-01,7200,Electricity,428
+2027-01,7300,Advertising,1140
+2027-01,7400,Travelling,475
+2027-01,7502,Telephone and internet,332
+2027-01,7504,Computer software,570
+2027-01,7600,Legal fees,380
+2027-01,7601,Audit and accountancy fees,475
+2027-01,7700,Insurance,285
+2027-01,7900,Bank charges,76
+2027-01,7903,Loan interest paid,238
+2027-01,8000,Depreciation,900
+2027-01,7605,Consultancy fees,665
+2027-02,4000,Sales - products,-42000
+2027-02,4010,Sales - services,-15000
+2027-02,4900,Discounts allowed,600
+2027-02,5000,Materials purchased,18000
+2027-02,5100,Carriage inwards,900
+2027-02,6000,Subcontractor costs,4000
+2027-02,7000,Gross wages,14000
+2027-02,7006,Employers national insurance,1600
+2027-02,7010,Pension contributions,700
+2027-02,7100,Rent,3000
+2027-02,7103,Business rates,800
+2027-02,7200,Electricity,450
+2027-02,7300,Advertising,1200
+2027-02,7400,Travelling,500
+2027-02,7502,Telephone and internet,350
+2027-02,7504,Computer software,600
+2027-02,7600,Legal fees,400
+2027-02,7601,Audit and accountancy fees,500
+2027-02,7700,Insurance,300
+2027-02,7900,Bank charges,80
+2027-02,7903,Loan interest paid,250
+2027-02,8000,Depreciation,900
+2027-02,7605,Consultancy fees,700
+2027-03,4000,Sales - products,-44940
+2027-03,4010,Sales - services,-16050
+2027-03,4900,Discounts allowed,642
+2027-03,5000,Materials purchased,19260
+2027-03,5100,Carriage inwards,963
+2027-03,6000,Subcontractor costs,4280
+2027-03,7000,Gross wages,14980
+2027-03,7006,Employers national insurance,1712
+2027-03,7010,Pension contributions,749
+2027-03,7100,Rent,3210
+2027-03,7103,Business rates,856
+2027-03,7200,Electricity,482
+2027-03,7300,Advertising,1284
+2027-03,7400,Travelling,535
+2027-03,7502,Telephone and internet,374
+2027-03,7504,Computer software,642
+2027-03,7600,Legal fees,428
+2027-03,7601,Audit and accountancy fees,535
+2027-03,7700,Insurance,321
+2027-03,7900,Bank charges,86
+2027-03,7903,Loan interest paid,268
+2027-03,8000,Depreciation,900
+2027-03,7605,Consultancy fees,749

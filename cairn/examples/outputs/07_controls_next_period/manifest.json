@@ -1,0 +1,22 @@
+{
+  "approved": true,
+  "cairn_core": "0.1.0",
+  "code": "4ff17914a3652024a0cea1f3fbb2482ff3022fa3976d941db00484bb4a449046",
+  "inputs": {
+    "adjustments.csv": "75d4cb65f15c624a0a24fd2bea011b04e475f9a7bd2caf455fd4706d4e2f18c9",
+    "budget.csv": "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202",
+    "closing.csv": "6753af7196462acdbefed060e427df2f723d1712692836df075b3798a2b3d1f7",
+    "decisions.csv": "678886a10961fd959b63136a953d6b8fd37bdf3cc82e2dca43f79959fa337d4f",
+    "management.csv": "ea53764cb23fe0214d27cfb4de2accf9571d6eb32dfdf05b045f4b29d48b027b",
+    "previous.json": "88cc0322b4422962d473b4ca5e14257b2804fa51a729c2a908b7bca9ba8b7610",
+    "run.toml": "69e76e316c69cbbd8b1a6bd9934bf5b36846d0424e66f8679ac909a3340ba189",
+    "trial_balance.csv": "371ad939c90bb9cb73a14563cfd2e825e4a32dc2263cd7824ec8e02326f9b88f"
+  },
+  "outputs": {
+    "mapping.csv": "cdcbe71ed4159c7a412844d075eeec0deb30d31e0d1468fb7d6205f08470e318",
+    "pack.html": "b7c6ac75368bbb4bdf8b43d35013ed01c59abcd1e08d51423a08a4f7febefeb8",
+    "pack.pdf": "c03a8a99fa177e4ef9ab999425be964500502490cbe8debafc246d045d42b452",
+    "pack.xlsx": "ca6df29c57d38f3a86dabfee137d3614fd5b05b224492971f8cfaf05e150d84b",
+    "results.json": "a0e70c7a9344ad9ee11c47346112a754e6f31bf5e3cffc8108e5b1997fb7f195"
+  }
+}

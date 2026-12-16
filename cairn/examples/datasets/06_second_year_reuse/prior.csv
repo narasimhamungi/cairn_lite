@@ -1,0 +1,32 @@
+ledger,account_code,account_name,line_code
+main,0030,Office equipment,BS.NCA.FIXTURES
+main,0031,Office equipment depreciation,BS.NCA.ACC_DEPRECIATION
+main,1100,Trade debtors,BS.CA.RECEIVABLES
+main,1200,Bank current account,BS.CA.BANK
+main,2100,Trade creditors,BS.CL.PAYABLES
+main,2202,VAT liability,BS.CL.VAT
+main,2300,Bank loan,BS.NCL.BORROWINGS
+main,3000,Ordinary shares,BS.EQUITY.SHARE_CAPITAL
+main,3200,Profit and loss reserve,BS.EQUITY.RETAINED
+main,4000,Sales - products,PL.REV.GOODS
+main,4010,Sales - services,PL.REV.SERVICES
+main,4900,Discounts allowed,PL.REV.RETURNS
+main,5000,Materials purchased,PL.COGS.MATERIALS
+main,5100,Carriage inwards,PL.COGS.FREIGHT
+main,6000,Subcontractor costs,PL.COGS.SUBCONTRACT
+main,7000,Gross wages,PL.STAFF.WAGES
+main,7006,Employers national insurance,PL.STAFF.SOCIAL
+main,7010,Pension contributions,PL.STAFF.PENSION
+main,7100,Rent,PL.PREMISES.RENT
+main,7103,Business rates,PL.PREMISES.RATES
+main,7200,Electricity,PL.PREMISES.UTILITIES
+main,7300,Advertising,PL.SELLING.MARKETING
+main,7400,Travelling,PL.SELLING.TRAVEL
+main,7502,Telephone,PL.ADMIN.TELECOM
+main,7504,Computer software,PL.ADMIN.IT
+main,7600,Legal fees,PL.ADMIN.LEGAL
+main,7601,Audit and accountancy fees,PL.ADMIN.AUDIT
+main,7700,Insurance,PL.ADMIN.INSURANCE
+main,7900,Bank charges,PL.ADMIN.BANK
+main,7903,Loan interest paid,PL.FINANCE.INTEREST
+main,8000,Depreciation,PL.DA.DEPRECIATION

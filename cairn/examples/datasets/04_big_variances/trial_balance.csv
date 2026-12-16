@@ -1,0 +1,178 @@
+Period,Nominal Code,Account Name,Debit,Credit
+OPENING,0030,Office equipment,36000.00,
+OPENING,0031,Office equipment depreciation,,12000.00
+OPENING,1100,Trade debtors,48000.00,
+OPENING,1200,Bank current account,25000.00,
+OPENING,2100,Trade creditors,,22000.00
+OPENING,2202,VAT liability,,8000.00
+OPENING,2300,Bank loan,,30000.00
+OPENING,3000,Ordinary shares,,1000.00
+OPENING,3200,Profit and loss reserve,,36000.00
+2026-04,0031,Office equipment depreciation,,900.00
+2026-04,1100,Trade debtors,2175.53,
+2026-04,1200,Bank current account,5160.53,
+2026-04,2100,Trade creditors,799.30,
+2026-04,2202,VAT liability,354.32,
+2026-04,2300,Bank loan,500.00,
+2026-04,4000,Sales - products,,42022.80
+2026-04,4010,Sales - services,,14335.47
+2026-04,4900,Discounts allowed,581.50,
+2026-04,5000,Materials purchased,17606.15,
+2026-04,5100,Carriage inwards,915.07,
+2026-04,6000,Subcontractor costs,4263.51,
+2026-04,7000,Gross wages,13160.70,
+2026-04,7006,Employers national insurance,1482.63,
+2026-04,7010,Pension contributions,706.49,
+2026-04,7100,Rent,3102.97,
+2026-04,7103,Business rates,857.49,
+2026-04,7200,Electricity,449.98,
+2026-04,7300,Advertising,1154.12,
+2026-04,7400,Travelling,522.49,
+2026-04,7502,Telephone and internet,369.35,
+2026-04,7504,Computer software,624.84,
+2026-04,7600,Legal fees,418.18,
+2026-04,7601,Audit and accountancy fees,499.02,
+2026-04,7700,Insurance,305.48,
+2026-04,7900,Bank charges,75.28,
+2026-04,7903,Loan interest paid,273.34,
+2026-04,8000,Depreciation,900.00,
+2026-05,0031,Office equipment depreciation,,900.00
+2026-05,1100,Trade debtors,,1637.14
+2026-05,1200,Bank current account,12583.94,
+2026-05,2100,Trade creditors,,291.96
+2026-05,2202,VAT liability,336.70,
+2026-05,2300,Bank loan,500.00,
+2026-05,4000,Sales - products,,40667.66
+2026-05,4010,Sales - services,,15861.23
+2026-05,4900,Discounts allowed,572.40,
+2026-05,5000,Materials purchased,16235.06,
+2026-05,5100,Carriage inwards,824.91,
+2026-05,6000,Subcontractor costs,3906.22,
+2026-05,7000,Gross wages,13126.40,
+2026-05,7006,Employers national insurance,1567.84,
+2026-05,7010,Pension contributions,597.42,
+2026-05,7100,Rent,2800.28,
+2026-05,7103,Business rates,839.54,
+2026-05,7200,Electricity,415.63,
+2026-05,7300,Advertising,1244.14,
+2026-05,7400,Travelling,479.79,
+2026-05,7502,Telephone and internet,349.35,
+2026-05,7504,Computer software,599.73,
+2026-05,7600,Legal fees,382.48,
+2026-05,7601,Audit and accountancy fees,481.45,
+2026-05,7700,Insurance,301.33,
+2026-05,7900,Bank charges,73.75,
+2026-05,7903,Loan interest paid,239.63,
+2026-05,8000,Depreciation,900.00,
+2026-06,0031,Office equipment depreciation,,900.00
+2026-06,1100,Trade debtors,2254.20,
+2026-06,1200,Bank current account,,3988.44
+2026-06,2100,Trade creditors,373.04,
+2026-06,2202,VAT liability,,115.77
+2026-06,2300,Bank loan,500.00,
+2026-06,4000,Sales - products,,35027.50
+2026-06,4010,Sales - services,,13649.33
+2026-06,4900,Discounts allowed,622.37,
+2026-06,5000,Materials purchased,15808.42,
+2026-06,5100,Carriage inwards,923.26,
+2026-06,6000,Subcontractor costs,4297.61,
+2026-06,7000,Gross wages,14713.56,
+2026-06,7006,Employers national insurance,1805.35,
+2026-06,7010,Pension contributions,706.35,
+2026-06,7100,Rent,2889.79,
+2026-06,7103,Business rates,811.44,
+2026-06,7200,Electricity,454.48,
+2026-06,7300,Advertising,2700.51,
+2026-06,7400,Travelling,471.80,
+2026-06,7502,Telephone and internet,370.83,
+2026-06,7504,Computer software,1575.38,
+2026-06,7600,Legal fees,425.74,
+2026-06,7601,Audit and accountancy fees,436.78,
+2026-06,7700,Insurance,295.23,
+2026-06,7900,Bank charges,79.76,
+2026-06,7903,Loan interest paid,265.14,
+2026-06,8000,Depreciation,900.00,
+2026-07,0031,Office equipment depreciation,,900.00
+2026-07,1100,Trade debtors,,5892.10
+2026-07,1200,Bank current account,242.23,
+2026-07,2100,Trade creditors,2294.06,
+2026-07,2202,VAT liability,119.72,
+2026-07,2300,Bank loan,500.00,
+2026-07,4000,Sales - products,,32797.78
+2026-07,4010,Sales - services,,11545.29
+2026-07,4900,Discounts allowed,528.34,
+2026-07,5000,Materials purchased,15890.06,
+2026-07,5100,Carriage inwards,834.14,
+2026-07,6000,Subcontractor costs,3719.95,
+2026-07,7000,Gross wages,14446.85,
+2026-07,7006,Employers national insurance,1531.59,
+2026-07,7010,Pension contributions,673.77,
+2026-07,7100,Rent,2778.65,
+2026-07,7103,Business rates,657.81,
+2026-07,7200,Electricity,437.85,
+2026-07,7300,Advertising,2040.57,
+2026-07,7400,Travelling,485.62,
+2026-07,7502,Telephone and internet,336.76,
+2026-07,7504,Computer software,1378.99,
+2026-07,7600,Legal fees,343.26,
+2026-07,7601,Audit and accountancy fees,446.58,
+2026-07,7700,Insurance,259.17,
+2026-07,7900,Bank charges,63.95,
+2026-07,7903,Loan interest paid,225.25,
+2026-07,8000,Depreciation,900.00,
+2026-08,0031,Office equipment depreciation,,900.00
+2026-08,1100,Trade debtors,,2340.07
+2026-08,1200,Bank current account,,888.50
+2026-08,2100,Trade creditors,1175.44,
+2026-08,2202,VAT liability,,2163.80
+2026-08,2300,Bank loan,500.00,
+2026-08,4000,Sales - products,,30090.35
+2026-08,4010,Sales - services,,11770.00
+2026-08,4900,Discounts allowed,512.54,
+2026-08,5000,Materials purchased,14980.64,
+2026-08,5100,Carriage inwards,807.02,
+2026-08,6000,Subcontractor costs,3691.78,
+2026-08,7000,Gross wages,14729.92,
+2026-08,7006,Employers national insurance,1340.97,
+2026-08,7010,Pension contributions,596.74,
+2026-08,7100,Rent,2549.95,
+2026-08,7103,Business rates,702.10,
+2026-08,7200,Electricity,426.34,
+2026-08,7300,Advertising,1900.46,
+2026-08,7400,Travelling,462.44,
+2026-08,7502,Telephone and internet,309.44,
+2026-08,7504,Computer software,1277.13,
+2026-08,7600,Legal fees,309.46,
+2026-08,7601,Audit and accountancy fees,430.90,
+2026-08,7700,Insurance,260.75,
+2026-08,7900,Bank charges,69.30,
+2026-08,7903,Loan interest paid,219.40,
+2026-08,8000,Depreciation,900.00,
+2026-09,0031,Office equipment depreciation,,900.00
+2026-09,1100,Trade debtors,1190.85,
+2026-09,1200,Bank current account,,8856.33
+2026-09,2100,Trade creditors,884.32,
+2026-09,2202,VAT liability,,497.22
+2026-09,2300,Bank loan,500.00,
+2026-09,4000,Sales - products,,34215.55
+2026-09,4010,Sales - services,,14187.21
+2026-09,4900,Discounts allowed,666.93,
+2026-09,5000,Materials purchased,18962.63,
+2026-09,5100,Carriage inwards,911.40,
+2026-09,6000,Subcontractor costs,4246.27,
+2026-09,7000,Gross wages,16971.61,
+2026-09,7006,Employers national insurance,1678.67,
+2026-09,7010,Pension contributions,742.11,
+2026-09,7100,Rent,3146.78,
+2026-09,7103,Business rates,812.69,
+2026-09,7200,Electricity,520.61,
+2026-09,7300,Advertising,2270.65,
+2026-09,7400,Travelling,525.35,
+2026-09,7502,Telephone and internet,373.54,
+2026-09,7504,Computer software,1741.81,
+2026-09,7600,Legal fees,473.75,
+2026-09,7601,Audit and accountancy fees,468.12,
+2026-09,7700,Insurance,321.79,
+2026-09,7900,Bank charges,88.14,
+2026-09,7903,Loan interest paid,258.29,
+2026-09,8000,Depreciation,900.00,

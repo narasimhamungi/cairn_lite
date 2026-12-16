@@ -1,0 +1,27 @@
+ledger,account_code,account_name,line_code
+main,00300,Fixtures & fittings - cost,BS.NCA.FIXTURES
+main,00310,F&F - accum depn,BS.NCA.ACC_DEPRECIATION
+main,11000,Debtors control,BS.CA.RECEIVABLES
+main,11500,Prepayments,BS.CA.PREPAYMENTS
+main,12000,Main bank current a/c,BS.CA.BANK
+main,21000,Creditors control,BS.CL.PAYABLES
+main,21500,Accruals,BS.CL.ACCRUALS
+main,22000,VAT control,BS.CL.VAT
+main,22100,PAYE/NI control,BS.CL.PAYROLL_TAX
+main,30000,Share cap,BS.EQUITY.SHARE_CAPITAL
+main,32000,Ret. earnings b/f,BS.EQUITY.RETAINED
+main,40100,Sales - consultancy,PL.REV.SERVICES
+main,40200,Product sales UK,PL.REV.GOODS
+main,40900,Disc allowed,PL.REV.RETURNS
+main,50100,Purch - raw mats,PL.COGS.MATERIALS
+main,50500,Carr. inwards,PL.COGS.FREIGHT
+main,70100,Salaries & wages,PL.STAFF.WAGES
+main,70150,Ers NIC,PL.STAFF.SOCIAL
+main,71000,Office rent,PL.PREMISES.RENT
+main,72000,Light & heat,PL.PREMISES.UTILITIES
+main,73000,Adv & promo,PL.SELLING.MARKETING
+main,75000,Tel & bband,PL.ADMIN.TELECOM
+main,75500,Software subs,PL.ADMIN.IT
+main,76000,Prof fees,PL.ADMIN.LEGAL
+main,78000,Depn - F&F,PL.DA.DEPRECIATION
+main,79000,Bank chgs,PL.ADMIN.BANK

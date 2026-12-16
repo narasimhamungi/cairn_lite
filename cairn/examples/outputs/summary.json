@@ -1,0 +1,867 @@
+{
+  "code": "4ff17914a3652024a0cea1f3fbb2482ff3022fa3976d941db00484bb4a449046",
+  "datasets": [
+    {
+      "approved": true,
+      "blocking": [],
+      "commentary": {
+        "reporting_month": [
+          "The period shows a profit of £11,337 against a budgeted profit of £8,396, £2,941 (35.0%) better than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£1,442 (2.4%) better), Staff costs (£831 (4.8%) better), Cost of sales (£636 (2.6%) better)."
+        ],
+        "year_to_date": [
+          "The period shows a profit of £36,860 against a budgeted profit of £45,992, £9,132 (19.9%) worse than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£10,471 (3.2%) worse), Cost of sales (£1,643 (1.2%) better), Administrative expenses (£281 (2.1%) worse)."
+        ]
+      },
+      "company": "Larkspur Components Ltd",
+      "description": "Sage-style nominal codes and names, a debit and credit trial balance, a long budget and control totals. Expected to be approved.",
+      "files": [
+        {
+          "amounts_read": 177,
+          "debit_total": "445472.30",
+          "entity": "SME",
+          "file": "trial_balance.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 177
+        },
+        {
+          "amounts_read": 264,
+          "debit_total": "589562",
+          "entity": "SME",
+          "file": "budget.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 264
+        }
+      ],
+      "findings": 0,
+      "inputs": {
+        "budget.csv": "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202",
+        "decisions.csv": "57eaf7cfd00f57b908eb1cf2ea45be28d4ad6a2b47c8bef32e2704463a71abaf",
+        "run.toml": "7fb11745ee2b3d28c3ce47c15ef3636a9c71d2a2004683938951f35a07023b4c",
+        "trial_balance.csv": "855ee3f234ca344c79bbb2484a7531be2c1d9cc79d8e654c9d01b92522e069a8"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 20,
+        "accounts": 31,
+        "accounts_with_truth": 31,
+        "bands": {
+          "batch_confirm": 20,
+          "explicit_confirm": 8,
+          "user_picks": 3
+        },
+        "coverage": "0.935",
+        "final_accuracy": "1.000",
+        "final_correct": 31,
+        "preselect_precision": "0.964",
+        "preselected": 28,
+        "preselected_correct": 27,
+        "reviewer_decisions": 11,
+        "suggested": 29,
+        "top_suggestion_accuracy": "0.903",
+        "top_suggestion_correct": 28,
+        "wrong_but_preselected": 1
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "01_clean_sme",
+      "outputs": {
+        "mapping.csv": "cdcbe71ed4159c7a412844d075eeec0deb30d31e0d1468fb7d6205f08470e318",
+        "pack.html": "37aba7a8a9819d3d6faa9af5814f9b3ff89349e976e610fd83756919b450704e",
+        "pack.pdf": "9d6caf0fb2b73733069e38075f009213ed9e1782c1a3427eb87c13d1425d1314",
+        "pack.xlsx": "58ad87168f85c312ba81dd241d801454987948560f956355c6168bf3bdc9a46a",
+        "results.json": "5a31495ecb8209b06dca1575526f1a3e4cda7b19ba86da28ee59ffda622e4cab"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Clean SME export",
+      "warnings": [],
+      "year_to_date": {
+        "PL.GROSS": {
+          "actual": "-187481.90",
+          "budget": "-196310",
+          "percent": "4.5",
+          "variance": "8828.10"
+        },
+        "PL.OPEX": {
+          "actual": "143746.93",
+          "budget": "143453",
+          "percent": "0.2",
+          "variance": "293.93"
+        },
+        "PL.PROFIT": {
+          "actual": "-36860.30",
+          "budget": "-45992",
+          "percent": "19.9",
+          "variance": "9131.70"
+        },
+        "PL.REV": {
+          "actual": "-320033.32",
+          "budget": "-330504",
+          "percent": "3.2",
+          "variance": "10470.68"
+        }
+      }
+    },
+    {
+      "approved": true,
+      "blocking": [],
+      "commentary": {
+        "reporting_month": [
+          "The period shows a profit of £8,911 against a budgeted profit of £11,361, £2,450 (21.6%) worse than budget.",
+          "Revenue was £34,794 against a budget of £36,782, £1,988 (5.4%) worse than budget, mostly Rendering of services (£1,252)."
+        ],
+        "year_to_date": [
+          "The period shows a profit of £65,196 against a budgeted profit of £62,573, £2,623 (4.2%) better than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£3,313 (1.6%) better), Staff costs (£385 (0.5%) worse), Cost of sales (£281 (1.1%) worse)."
+        ]
+      },
+      "company": "Fernhill Advisory Ltd",
+      "description": "Five-digit codes outside the template, abbreviations and contra names, one signed amount column with brackets, thousands separators and pound signs, month headings such as Apr-26, and a months-across XLSX budget. Expected to be approved after review.",
+      "files": [
+        {
+          "amounts_read": 149,
+          "debit_total": "291654.48",
+          "entity": "MX",
+          "file": "tb_export.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "e22a70dba99d26d8",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 149
+        },
+        {
+          "amounts_read": 180,
+          "debit_total": "291719",
+          "entity": "MX",
+          "file": "budget.xlsx",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "months_across",
+          "layout_fingerprint": "0ec89dea7ccb40e0",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 15
+        }
+      ],
+      "findings": 0,
+      "inputs": {
+        "budget.xlsx": "4763ac955907def263dc263a3ce82971ae732828f1b4d44a3a70475e744776c9",
+        "decisions.csv": "b25b5dceba05f2e24e6377a6b4f795407ce3691ae5cebcc8c6daca612f183a82",
+        "run.toml": "c24be218ec02a6340d8eb18275796af5c0c2d2e89a6ef9280f506dc000029838",
+        "tb_export.csv": "61e6c98bb34bc810ad2896e49ed1b3af3968552a81e8d876733e5f45ee36f6ca"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 0,
+        "accounts": 26,
+        "accounts_with_truth": 26,
+        "bands": {
+          "unmapped": 8,
+          "user_picks": 18
+        },
+        "coverage": "0.654",
+        "final_accuracy": "1.000",
+        "final_correct": 26,
+        "preselect_precision": null,
+        "preselected": 0,
+        "preselected_correct": 0,
+        "reviewer_decisions": 26,
+        "suggested": 17,
+        "top_suggestion_accuracy": "0.500",
+        "top_suggestion_correct": 13,
+        "wrong_but_preselected": 0
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "02_messy_export",
+      "outputs": {
+        "mapping.csv": "c6d71d70576ad680a4b947f847c920eafdcee10f0f7ed154d99284481a232726",
+        "pack.html": "5e576415a507092110a63438dd557bc894c25db57a569bdebcf18c2d1ba545ca",
+        "pack.pdf": "2983a6771344dbb77f652a538977e854f526a4a03a3603a0884f4c57fb30af29",
+        "pack.xlsx": "9f242e421f3edbf89c9302f3a1c76af114c1cef58613d00d8527e6ca982b762e",
+        "results.json": "40713297cc183aa65ed355b04c28f2e99546c44688d512f935bff9a59570dee8"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Messy export",
+      "warnings": [],
+      "year_to_date": {
+        "PL.GROSS": {
+          "actual": "-179710.49",
+          "budget": "-176679",
+          "percent": "-1.7",
+          "variance": "-3031.49"
+        },
+        "PL.OPEX": {
+          "actual": "111514.36",
+          "budget": "111106",
+          "percent": "0.4",
+          "variance": "408.36"
+        },
+        "PL.PROFIT": {
+          "actual": "-65196.13",
+          "budget": "-62573",
+          "percent": "-4.2",
+          "variance": "-2623.13"
+        },
+        "PL.REV": {
+          "actual": "-206654.77",
+          "budget": "-203342",
+          "percent": "-1.6",
+          "variance": "-3312.77"
+        }
+      }
+    },
+    {
+      "approved": false,
+      "blocking": [
+        "control_debits_mismatch",
+        "duplicate_row",
+        "missing_month",
+        "tb_unbalanced",
+        "unmapped_activity"
+      ],
+      "commentary": {
+        "reporting_month": [],
+        "year_to_date": []
+      },
+      "company": "Larkspur Components Ltd",
+      "description": "A missing month, an unbalanced month, a duplicate row, an account no one can map and a control total that disagrees. Expected to be blocked, with each reason shown and no figures.",
+      "files": [
+        {
+          "amounts_read": 151,
+          "debit_total": "402940.34",
+          "entity": "SME",
+          "file": "trial_balance.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 151
+        },
+        {
+          "amounts_read": 264,
+          "debit_total": "589562",
+          "entity": "SME",
+          "file": "budget.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 264
+        }
+      ],
+      "findings": 6,
+      "inputs": {
+        "budget.csv": "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202",
+        "decisions.csv": "678886a10961fd959b63136a953d6b8fd37bdf3cc82e2dca43f79959fa337d4f",
+        "run.toml": "9f31aaa4a864b0549bd77b95616f32204eed8afe73b5b2c9d7026df73c0e5884",
+        "trial_balance.csv": "c88c08dba282868e69dba7386948493ec7854673cf6dc9b6556ce2c72a38466c"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 20,
+        "accounts": 32,
+        "accounts_with_truth": 31,
+        "bands": {
+          "batch_confirm": 20,
+          "explicit_confirm": 8,
+          "unmapped": 1,
+          "user_picks": 3
+        },
+        "coverage": "0.935",
+        "final_accuracy": "1.000",
+        "final_correct": 31,
+        "preselect_precision": "0.964",
+        "preselected": 28,
+        "preselected_correct": 27,
+        "reviewer_decisions": 11,
+        "suggested": 29,
+        "top_suggestion_accuracy": "0.903",
+        "top_suggestion_correct": 28,
+        "wrong_but_preselected": 1
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "03_broken_inputs",
+      "outputs": {
+        "pack.html": "f41da5dc3d4dd14bbfcd689f467bf0d2de320043a1840d6931f37a6555874d15",
+        "results.json": "f40f54aa6ff4565dfbfce36d51fa0b072408fe1d1767861c32e84f2a44d8837e"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Broken inputs",
+      "warnings": [],
+      "year_to_date": null
+    },
+    {
+      "approved": true,
+      "blocking": [],
+      "commentary": {
+        "reporting_month": [
+          "The period shows a loss of £7,678 against a budgeted profit of £8,396, £16,074 (191.5%) worse than budget.",
+          "Revenue was £47,736 against a budget of £59,784, £12,048 (20.2%) worse than budget, mostly Sale of goods (£10,304)."
+        ],
+        "year_to_date": [
+          "The period shows a profit of £873 against a budgeted profit of £45,992, £45,119 (98.1%) worse than budget.",
+          "Revenue was £292,686 against a budget of £330,504, £37,818 (11.4%) worse than budget, mostly Sale of goods (£31,298).",
+          "Staff costs were £100,579 against a budget of £95,518, £5,061 (5.3%) worse than budget, mostly Wages and salaries (£5,109).",
+          "Selling and distribution was £14,258 against a budget of £9,962, £4,296 (43.1%) worse than budget, mostly Advertising and marketing (£4,278).",
+          "Administrative expenses were £16,617 against a budget of £13,068, £3,549 (27.2%) worse than budget, mostly IT and software (£3,682)."
+        ]
+      },
+      "company": "Harrow Mill Foods Ltd",
+      "description": "Revenue falls short of budget from June while wages, advertising and software run over. The commentary should name each of them.",
+      "files": [
+        {
+          "amounts_read": 177,
+          "debit_total": "437241.50",
+          "entity": "SME",
+          "file": "trial_balance.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 177
+        },
+        {
+          "amounts_read": 264,
+          "debit_total": "589562",
+          "entity": "SME",
+          "file": "budget.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 264
+        }
+      ],
+      "findings": 0,
+      "inputs": {
+        "budget.csv": "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202",
+        "decisions.csv": "678886a10961fd959b63136a953d6b8fd37bdf3cc82e2dca43f79959fa337d4f",
+        "run.toml": "5946238015b0f193ce464fccd6e8e7c0e41d681abcdc04f3dee79b0ea8086542",
+        "trial_balance.csv": "103f6cbbab966a1edfece2d42aa8ecbf07c8fac1c62139a19840b9af700f3859"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 20,
+        "accounts": 31,
+        "accounts_with_truth": 31,
+        "bands": {
+          "batch_confirm": 20,
+          "explicit_confirm": 7,
+          "user_picks": 4
+        },
+        "coverage": "0.935",
+        "final_accuracy": "1.000",
+        "final_correct": 31,
+        "preselect_precision": "0.963",
+        "preselected": 27,
+        "preselected_correct": 26,
+        "reviewer_decisions": 11,
+        "suggested": 29,
+        "top_suggestion_accuracy": "0.903",
+        "top_suggestion_correct": 28,
+        "wrong_but_preselected": 1
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "04_big_variances",
+      "outputs": {
+        "mapping.csv": "cdcbe71ed4159c7a412844d075eeec0deb30d31e0d1468fb7d6205f08470e318",
+        "pack.html": "90ca0f98950caefe9b6380e82f9e7871a10a426b5408b3d66f0e9d35692cf3a2",
+        "pack.pdf": "f65f239047b80c71e6ba0678097c62ea63697a3fff309737c546640c2a26dd58",
+        "pack.xlsx": "c4bfbf2ce95d6d245a56a40e021552abc264720a8f8bbcbb026670ee514a65c8",
+        "results.json": "ea32624ef58cd59145b457f75bd4797705fbaf5f88c9083b3eb57e0356401195"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Big variances",
+      "warnings": [],
+      "year_to_date": {
+        "PL.GROSS": {
+          "actual": "-163861.99",
+          "budget": "-196310",
+          "percent": "16.5",
+          "variance": "32448.01"
+        },
+        "PL.OPEX": {
+          "actual": "156108.09",
+          "budget": "143453",
+          "percent": "8.8",
+          "variance": "12655.09"
+        },
+        "PL.PROFIT": {
+          "actual": "-872.85",
+          "budget": "-45992",
+          "percent": "98.1",
+          "variance": "45119.15"
+        },
+        "PL.REV": {
+          "actual": "-292686.09",
+          "budget": "-330504",
+          "percent": "11.4",
+          "variance": "37817.91"
+        }
+      }
+    },
+    {
+      "approved": true,
+      "blocking": [],
+      "commentary": {
+        "reporting_month": [
+          "The period shows a profit of £11,883 against a budgeted profit of £14,628, £2,745 (18.8%) worse than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£1,978 (3.7%) worse), Staff costs (£449 (3.0%) worse), Premises costs (£361 (10.6%) worse)."
+        ],
+        "year_to_date": [
+          "The period shows a profit of £77,449 against a budgeted profit of £80,868, £3,419 (4.2%) worse than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Staff costs (£2,064 (2.5%) worse), Cost of sales (£1,474 (1.3%) worse), Revenue (£897 (0.3%) better)."
+        ]
+      },
+      "company": "Brightwater Group",
+      "description": "A trading ledger and a consulting ledger use the same codes for different things: 4000 is product sales in one and consultancy fees in the other. Each ledger has its own budget. Expected to be approved.",
+      "files": [
+        {
+          "amounts_read": 47,
+          "debit_total": "219958.72",
+          "entity": "TRD",
+          "file": "tb_trading.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "trading",
+          "locked": false,
+          "rows_in_file": 47
+        },
+        {
+          "amounts_read": 40,
+          "debit_total": "152088.02",
+          "entity": "CON",
+          "file": "tb_consulting.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "consulting",
+          "locked": false,
+          "rows_in_file": 40
+        },
+        {
+          "amounts_read": 48,
+          "debit_total": "282000",
+          "entity": "TRD",
+          "file": "budget_trading.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "trading",
+          "locked": false,
+          "rows_in_file": 48
+        },
+        {
+          "amounts_read": 48,
+          "debit_total": "164400",
+          "entity": "CON",
+          "file": "budget_consulting.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "consulting",
+          "locked": false,
+          "rows_in_file": 48
+        }
+      ],
+      "findings": 0,
+      "inputs": {
+        "budget_consulting.csv": "6a4ba03903d6b98b5a5336401933b3dc77754a5983a0e384b5fc359103c1d3a1",
+        "budget_trading.csv": "889a07860016355e44517dc5c91eb7b43c5329f92d3e7df28022ddfecff75d04",
+        "decisions.csv": "f10fa13a1e2e9b90c2b964d89c53b8f829693958d5c0cd6dc7ce61a035e22929",
+        "run.toml": "ad9b8e5bae18cf8963cd9f23ca4937e07111459fd2aafd1cd1a0146e2cc467db",
+        "tb_consulting.csv": "b788d1a87d5784a22c5901015b0d9dba880099aff5cedbab286ffeac939158f6",
+        "tb_trading.csv": "9458cba663052201a9865e22804cab60f6d7fff4435e3b59c4fb11cf2805c0ff"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 7,
+        "accounts": 17,
+        "accounts_with_truth": 17,
+        "bands": {
+          "batch_confirm": 7,
+          "explicit_confirm": 8,
+          "user_picks": 2
+        },
+        "coverage": "1.000",
+        "final_accuracy": "1.000",
+        "final_correct": 17,
+        "preselect_precision": "1.000",
+        "preselected": 15,
+        "preselected_correct": 15,
+        "reviewer_decisions": 10,
+        "suggested": 17,
+        "top_suggestion_accuracy": "0.941",
+        "top_suggestion_correct": 16,
+        "wrong_but_preselected": 0
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "05_two_ledgers",
+      "outputs": {
+        "mapping.csv": "12004ffcb204a76444756d938b1c3a52ff7b6e7a6caa7f0cb2d42eaab3d237f7",
+        "pack.html": "faf054cf566b463a269feb42be6feb8eeb8a924ff4bcd68ca07cc3ebe75450f6",
+        "pack.pdf": "af97402f2c7ae07e33793ea4cf7d4539bad531a1e1b7b2d1a7da34527c962892",
+        "pack.xlsx": "3842de27e070e85131d1486ebfb9532d2f2087d4c695340e598b070af7ffd21e",
+        "results.json": "e84d88e45b2a0aee5a9525024000fdd8c650e68fb9d576b09fb0e484e973e590"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Two ledgers",
+      "warnings": [],
+      "year_to_date": {
+        "PL.GROSS": {
+          "actual": "-181082.75",
+          "budget": "-181660",
+          "percent": "0.3",
+          "variance": "577.25"
+        },
+        "PL.OPEX": {
+          "actual": "103633.71",
+          "budget": "100792",
+          "percent": "2.8",
+          "variance": "2841.71"
+        },
+        "PL.PROFIT": {
+          "actual": "-77449.04",
+          "budget": "-80868",
+          "percent": "4.2",
+          "variance": "3418.96"
+        },
+        "PL.REV": {
+          "actual": "-299756.99",
+          "budget": "-298860",
+          "percent": "-0.3",
+          "variance": "-896.99"
+        }
+      }
+    },
+    {
+      "approved": true,
+      "blocking": [],
+      "commentary": {
+        "reporting_month": [
+          "The period shows a profit of £13,988 against a budgeted profit of £7,654, £6,334 (82.8%) better than budget.",
+          "Revenue was £64,197 against a budget of £59,784, £4,413 (7.4%) better than budget, mostly Sale of goods (£5,068)."
+        ],
+        "year_to_date": [
+          "The period shows a profit of £48,614 against a budgeted profit of £41,890, £6,724 (16.1%) better than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£3,994 (1.2%) better), Cost of sales (£1,827 (1.4%) better), Premises costs (£396 (1.6%) better)."
+        ]
+      },
+      "company": "Larkspur Components Ltd",
+      "description": "Last year's approved mapping is reused: accounts with the same code and name are accepted automatically. One account was renamed and one is new, so those two fall back to the template.",
+      "files": [
+        {
+          "amounts_read": 183,
+          "debit_total": "463556.72",
+          "entity": "SME",
+          "file": "trial_balance.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 183
+        },
+        {
+          "amounts_read": 276,
+          "debit_total": "597962",
+          "entity": "SME",
+          "file": "budget.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 276
+        }
+      ],
+      "findings": 0,
+      "inputs": {
+        "budget.csv": "25ed207cbb807b44ac2024ae322a5e50f8790940ba531b68bac2d408ecf65a90",
+        "decisions.csv": "f27265fc7ee09057879a6ce59a9820bf4078a91a34c240973ee7971baf1a9801",
+        "prior.csv": "89d3c0471ef30b0654b5c15f27ef8b3bc61bb325c58b993b06245823171e251f",
+        "run.toml": "1310fa60e89dd448b5299dfab8c259d97f3df7953e8f82353620952441b9ff56",
+        "trial_balance.csv": "0d6bb35408792889bc20d1c100de525a50fb6dbe9569196ce16f6f4f2bd86847"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 22,
+        "accounts": 32,
+        "accounts_with_truth": 32,
+        "bands": {
+          "auto_accept": 20,
+          "batch_confirm": 2,
+          "explicit_confirm": 10
+        },
+        "coverage": "1.000",
+        "final_accuracy": "1.000",
+        "final_correct": 32,
+        "preselect_precision": "1.000",
+        "preselected": 32,
+        "preselected_correct": 32,
+        "reviewer_decisions": 10,
+        "suggested": 32,
+        "top_suggestion_accuracy": "1.000",
+        "top_suggestion_correct": 32,
+        "wrong_but_preselected": 0
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "06_second_year_reuse",
+      "outputs": {
+        "mapping.csv": "e7c401589bfb2c4a2811a40beae9a51de4172ca8863a70d41fb580d82cee5455",
+        "pack.html": "c91be9a42458cd96c518074b2e485fd088675950fa248cde1bbe87fbf4d5eb75",
+        "pack.pdf": "ac553a07ec3076eaf930c331f7e7a89a247a1f60dec7f7eda3800fae9f39a284",
+        "pack.xlsx": "989cc69a5a080d6aad18b75e5b961a509ac9b187cd8a428f7f8d5ba4ea31320f",
+        "results.json": "8ec08f26288e45bd06a4a68ae62d3b7f322e9bfed5838dc2540b381513bd0a1e"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Second year with reuse",
+      "warnings": [],
+      "year_to_date": {
+        "PL.GROSS": {
+          "actual": "-202131.32",
+          "budget": "-196310",
+          "percent": "-3.0",
+          "variance": "-5821.32"
+        },
+        "PL.OPEX": {
+          "actual": "146631.10",
+          "budget": "147555",
+          "percent": "-0.6",
+          "variance": "-923.90"
+        },
+        "PL.PROFIT": {
+          "actual": "-48614.43",
+          "budget": "-41890",
+          "percent": "-16.1",
+          "variance": "-6724.43"
+        },
+        "PL.REV": {
+          "actual": "-334498.41",
+          "budget": "-330504",
+          "percent": "-1.2",
+          "variance": "-3994.41"
+        }
+      }
+    },
+    {
+      "approved": true,
+      "blocking": [],
+      "commentary": {
+        "reporting_month": [
+          "The period shows a profit of £7,136 against a budgeted profit of £8,396, £1,260 (15.0%) worse than budget.",
+          "Premises costs were £7,270 against a budget of £4,505, £2,765 (61.4%) worse than budget, mostly Rent (£2,796)."
+        ],
+        "year_to_date": [
+          "The period shows a profit of £48,723 against a budgeted profit of £45,992, £2,731 (5.9%) better than budget.",
+          "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£9,647 (2.9%) better), Cost of sales (£5,347 (4.0%) worse), Premises costs (£2,255 (9.1%) worse)."
+        ]
+      },
+      "company": "Larkspur Components Ltd",
+      "description": "The clean SME books with every control on: a closing balance file that agrees, a locked budget, a rent accrual approved by a second person, the board pack's figures rounded to the pound, and August's results. One telephone bill was posted to August after August was reported, so the pack names that restatement. Expected to be approved with warnings.",
+      "files": [
+        {
+          "amounts_read": 177,
+          "debit_total": "466184.72",
+          "entity": "SME",
+          "file": "trial_balance.csv",
+          "issues": 0,
+          "kind": "trial_balance",
+          "layout": "long",
+          "layout_fingerprint": "58d4af721fbf9c07",
+          "ledger": "main",
+          "locked": false,
+          "rows_in_file": 177
+        },
+        {
+          "amounts_read": 264,
+          "debit_total": "589562",
+          "entity": "SME",
+          "file": "budget.csv",
+          "issues": 0,
+          "kind": "budget",
+          "layout": "long",
+          "layout_fingerprint": "3dbb99379c452980",
+          "ledger": "main",
+          "locked": true,
+          "rows_in_file": 264
+        }
+      ],
+      "findings": 2,
+      "inputs": {
+        "adjustments.csv": "75d4cb65f15c624a0a24fd2bea011b04e475f9a7bd2caf455fd4706d4e2f18c9",
+        "budget.csv": "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202",
+        "closing.csv": "6753af7196462acdbefed060e427df2f723d1712692836df075b3798a2b3d1f7",
+        "decisions.csv": "678886a10961fd959b63136a953d6b8fd37bdf3cc82e2dca43f79959fa337d4f",
+        "management.csv": "ea53764cb23fe0214d27cfb4de2accf9571d6eb32dfdf05b045f4b29d48b027b",
+        "previous.json": "88cc0322b4422962d473b4ca5e14257b2804fa51a729c2a908b7bca9ba8b7610",
+        "run.toml": "69e76e316c69cbbd8b1a6bd9934bf5b36846d0424e66f8679ac909a3340ba189",
+        "trial_balance.csv": "371ad939c90bb9cb73a14563cfd2e825e4a32dc2263cd7824ec8e02326f9b88f"
+      },
+      "mapping": {
+        "accepted_and_wrong": 0,
+        "accepted_without_review": 20,
+        "accounts": 31,
+        "accounts_with_truth": 31,
+        "bands": {
+          "batch_confirm": 20,
+          "explicit_confirm": 8,
+          "user_picks": 3
+        },
+        "coverage": "0.935",
+        "final_accuracy": "1.000",
+        "final_correct": 31,
+        "preselect_precision": "0.964",
+        "preselected": 28,
+        "preselected_correct": 27,
+        "reviewer_decisions": 11,
+        "suggested": 29,
+        "top_suggestion_accuracy": "0.903",
+        "top_suggestion_correct": 28,
+        "wrong_but_preselected": 1
+      },
+      "months": [
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "name": "07_controls_next_period",
+      "outputs": {
+        "mapping.csv": "cdcbe71ed4159c7a412844d075eeec0deb30d31e0d1468fb7d6205f08470e318",
+        "pack.html": "b7c6ac75368bbb4bdf8b43d35013ed01c59abcd1e08d51423a08a4f7febefeb8",
+        "pack.pdf": "c03a8a99fa177e4ef9ab999425be964500502490cbe8debafc246d045d42b452",
+        "pack.xlsx": "ca6df29c57d38f3a86dabfee137d3614fd5b05b224492971f8cfaf05e150d84b",
+        "results.json": "a0e70c7a9344ad9ee11c47346112a754e6f31bf5e3cffc8108e5b1997fb7f195"
+      },
+      "replay_differences": [],
+      "replay_identical": true,
+      "title": "Controls and the next period",
+      "warnings": [
+        "restated_balance",
+        "restated_month"
+      ],
+      "year_to_date": {
+        "PL.GROSS": {
+          "actual": "-200610.76",
+          "budget": "-196310",
+          "percent": "-2.2",
+          "variance": "-4300.76"
+        },
+        "PL.OPEX": {
+          "actual": "144996.53",
+          "budget": "143453",
+          "percent": "1.1",
+          "variance": "1543.53"
+        },
+        "PL.PROFIT": {
+          "actual": "-48722.88",
+          "budget": "-45992",
+          "percent": "-5.9",
+          "variance": "-2730.88"
+        },
+        "PL.REV": {
+          "actual": "-340151.37",
+          "budget": "-330504",
+          "percent": "-2.9",
+          "variance": "-9647.37"
+        }
+      }
+    }
+  ],
+  "totals": {
+    "accepted_and_wrong": 0,
+    "accepted_without_review": 109,
+    "accounts": 200,
+    "accounts_with_truth": 199,
+    "approved": 6,
+    "blocked": 1,
+    "final_correct": 199,
+    "preselect_precision": "0.975",
+    "preselected": 158,
+    "preselected_correct": 154,
+    "replays_identical": 7,
+    "reviewer_decisions": 90,
+    "suggested": 182,
+    "top_suggestion_accuracy": "0.869",
+    "top_suggestion_correct": 173,
+    "wrong_but_preselected": 4
+  }
+}

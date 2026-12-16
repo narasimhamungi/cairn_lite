@@ -1,0 +1,15 @@
+{
+  "approved": false,
+  "cairn_core": "0.1.0",
+  "code": "4ff17914a3652024a0cea1f3fbb2482ff3022fa3976d941db00484bb4a449046",
+  "inputs": {
+    "budget.csv": "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202",
+    "decisions.csv": "678886a10961fd959b63136a953d6b8fd37bdf3cc82e2dca43f79959fa337d4f",
+    "run.toml": "9f31aaa4a864b0549bd77b95616f32204eed8afe73b5b2c9d7026df73c0e5884",
+    "trial_balance.csv": "c88c08dba282868e69dba7386948493ec7854673cf6dc9b6556ce2c72a38466c"
+  },
+  "outputs": {
+    "pack.html": "f41da5dc3d4dd14bbfcd689f467bf0d2de320043a1840d6931f37a6555874d15",
+    "results.json": "f40f54aa6ff4565dfbfce36d51fa0b072408fe1d1767861c32e84f2a44d8837e"
+  }
+}

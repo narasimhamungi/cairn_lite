@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "cairn_core": "0.1.0",
+  "code": "4ff17914a3652024a0cea1f3fbb2482ff3022fa3976d941db00484bb4a449046",
+  "inputs": {
+    "budget.xlsx": "4763ac955907def263dc263a3ce82971ae732828f1b4d44a3a70475e744776c9",
+    "decisions.csv": "b25b5dceba05f2e24e6377a6b4f795407ce3691ae5cebcc8c6daca612f183a82",
+    "run.toml": "c24be218ec02a6340d8eb18275796af5c0c2d2e89a6ef9280f506dc000029838",
+    "tb_export.csv": "61e6c98bb34bc810ad2896e49ed1b3af3968552a81e8d876733e5f45ee36f6ca"
+  },
+  "outputs": {
+    "mapping.csv": "c6d71d70576ad680a4b947f847c920eafdcee10f0f7ed154d99284481a232726",
+    "pack.html": "5e576415a507092110a63438dd557bc894c25db57a569bdebcf18c2d1ba545ca",
+    "pack.pdf": "2983a6771344dbb77f652a538977e854f526a4a03a3603a0884f4c57fb30af29",
+    "pack.xlsx": "9f242e421f3edbf89c9302f3a1c76af114c1cef58613d00d8527e6ca982b762e",
+    "results.json": "40713297cc183aa65ed355b04c28f2e99546c44688d512f935bff9a59570dee8"
+  }
+}

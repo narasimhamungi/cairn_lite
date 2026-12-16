@@ -1,0 +1,2192 @@
+{
+  "adjustments": {
+    "effect": {},
+    "items": []
+  },
+  "amounts_in": "units",
+  "approval": "run",
+  "approved": true,
+  "approved_by": "Jo Okafor",
+  "commentary": {
+    "reporting_month": [
+      "The period shows a profit of £8,172 against a budgeted profit of £6,818, £1,354 (19.9%) better than budget.",
+      "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£1,786 (3.6%) better), Staff costs (£798 (5.6%) worse), Cost of sales (£284 (1.4%) better)."
+    ],
+    "year_to_date": [
+      "The period shows a profit of £41,737 against a budgeted profit of £37,596, £4,141 (11.0%) better than budget.",
+      "Cost of sales was £116,600 against a budget of £109,920, £6,680 (6.1%) worse than budget, mostly Materials and goods purchased (£5,794)."
+    ]
+  },
+  "company": "Larkspur Components Ltd",
+  "currency": "GBP",
+  "every": 1,
+  "files": [
+    {
+      "amounts_read": 149,
+      "debit_total": "402894.03",
+      "entity": "SME",
+      "file": "trial_balance.csv",
+      "issues": 0,
+      "kind": "trial_balance",
+      "layout": "long",
+      "layout_fingerprint": "58d4af721fbf9c07",
+      "ledger": "main",
+      "locked": false,
+      "rows_in_file": 149
+    },
+    {
+      "amounts_read": 264,
+      "debit_total": "589562",
+      "entity": "SME",
+      "file": "budget.csv",
+      "issues": 0,
+      "kind": "budget",
+      "layout": "long",
+      "layout_fingerprint": "3dbb99379c452980",
+      "ledger": "main",
+      "locked": true,
+      "rows_in_file": 264
+    }
+  ],
+  "findings": [],
+  "mapping": {
+    "accounts": [
+      {
+        "account_code": "0030",
+        "band": "explicit_confirm",
+        "confidence": "0.85",
+        "final_line": "BS.NCA.FIXTURES",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "BS.NCA.FIXTURES"
+      },
+      {
+        "account_code": "0031",
+        "band": "user_picks",
+        "confidence": "0.50",
+        "final_line": "BS.NCA.ACC_DEPRECIATION",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": false,
+        "reason": "ambiguous_description",
+        "source": "reviewer",
+        "suggested_line": null
+      },
+      {
+        "account_code": "1100",
+        "band": "explicit_confirm",
+        "confidence": "0.92",
+        "final_line": "BS.CA.RECEIVABLES",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "BS.CA.RECEIVABLES"
+      },
+      {
+        "account_code": "1200",
+        "band": "explicit_confirm",
+        "confidence": "0.92",
+        "final_line": "BS.CA.BANK",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "BS.CA.BANK"
+      },
+      {
+        "account_code": "2100",
+        "band": "user_picks",
+        "confidence": "0.75",
+        "final_line": "BS.CL.PAYABLES",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": false,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "BS.CL.PAYABLES"
+      },
+      {
+        "account_code": "2202",
+        "band": "batch_confirm",
+        "confidence": "0.92",
+        "final_line": "BS.CL.VAT",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "BS.CL.VAT"
+      },
+      {
+        "account_code": "2300",
+        "band": "user_picks",
+        "confidence": "0.50",
+        "final_line": "BS.NCL.BORROWINGS",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": false,
+        "reason": "ambiguous_description",
+        "source": "reviewer",
+        "suggested_line": null
+      },
+      {
+        "account_code": "3000",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "BS.EQUITY.SHARE_CAPITAL",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "BS.EQUITY.SHARE_CAPITAL"
+      },
+      {
+        "account_code": "3200",
+        "band": "explicit_confirm",
+        "confidence": "0.85",
+        "final_line": "BS.EQUITY.RETAINED",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "BS.EQUITY.RETAINED"
+      },
+      {
+        "account_code": "4000",
+        "band": "explicit_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.REV.GOODS",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "PL.REV.GOODS"
+      },
+      {
+        "account_code": "4010",
+        "band": "explicit_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.REV.SERVICES",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "PL.REV.GOODS"
+      },
+      {
+        "account_code": "4900",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.REV.RETURNS",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.REV.RETURNS"
+      },
+      {
+        "account_code": "5000",
+        "band": "explicit_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.COGS.MATERIALS",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "PL.COGS.MATERIALS"
+      },
+      {
+        "account_code": "5100",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.COGS.FREIGHT",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.COGS.FREIGHT"
+      },
+      {
+        "account_code": "6000",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.COGS.SUBCONTRACT",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.COGS.SUBCONTRACT"
+      },
+      {
+        "account_code": "7000",
+        "band": "explicit_confirm",
+        "confidence": "0.92",
+        "final_line": "PL.STAFF.WAGES",
+        "layer": "template",
+        "ledger": "main",
+        "material": true,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "reviewer",
+        "suggested_line": "PL.STAFF.WAGES"
+      },
+      {
+        "account_code": "7006",
+        "band": "batch_confirm",
+        "confidence": "0.92",
+        "final_line": "PL.STAFF.SOCIAL",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.STAFF.SOCIAL"
+      },
+      {
+        "account_code": "7010",
+        "band": "batch_confirm",
+        "confidence": "0.92",
+        "final_line": "PL.STAFF.PENSION",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.STAFF.PENSION"
+      },
+      {
+        "account_code": "7100",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.PREMISES.RENT",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.PREMISES.RENT"
+      },
+      {
+        "account_code": "7103",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.PREMISES.RATES",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.PREMISES.RATES"
+      },
+      {
+        "account_code": "7200",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.PREMISES.UTILITIES",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.PREMISES.UTILITIES"
+      },
+      {
+        "account_code": "7300",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.SELLING.MARKETING",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.SELLING.MARKETING"
+      },
+      {
+        "account_code": "7400",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.SELLING.TRAVEL",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.SELLING.TRAVEL"
+      },
+      {
+        "account_code": "7502",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.ADMIN.TELECOM",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.ADMIN.TELECOM"
+      },
+      {
+        "account_code": "7504",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.ADMIN.IT",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.ADMIN.IT"
+      },
+      {
+        "account_code": "7600",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.ADMIN.LEGAL",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.ADMIN.LEGAL"
+      },
+      {
+        "account_code": "7601",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.ADMIN.AUDIT",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.ADMIN.AUDIT"
+      },
+      {
+        "account_code": "7700",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.ADMIN.INSURANCE",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.ADMIN.INSURANCE"
+      },
+      {
+        "account_code": "7900",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.ADMIN.BANK",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.ADMIN.BANK"
+      },
+      {
+        "account_code": "7903",
+        "band": "batch_confirm",
+        "confidence": "0.85",
+        "final_line": "PL.FINANCE.INTEREST",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.FINANCE.INTEREST"
+      },
+      {
+        "account_code": "8000",
+        "band": "batch_confirm",
+        "confidence": "0.92",
+        "final_line": "PL.DA.DEPRECIATION",
+        "layer": "template",
+        "ledger": "main",
+        "material": false,
+        "preselected": true,
+        "reason": "range_and_description_agree",
+        "source": "accepted",
+        "suggested_line": "PL.DA.DEPRECIATION"
+      }
+    ],
+    "bands": {
+      "batch_confirm": 20,
+      "explicit_confirm": 8,
+      "user_picks": 3
+    },
+    "sources": {
+      "accepted": 20,
+      "reviewer": 11
+    }
+  },
+  "materiality": {
+    "mapping_amount": "25000",
+    "variance_amount": "2500",
+    "variance_percent": "5"
+  },
+  "months": [
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+  ],
+  "narrative": {
+    "reporting_month": [
+      {
+        "accounts": [],
+        "edited_by": null,
+        "key": "PL.PROFIT",
+        "lines": [
+          {
+            "actual": "8171.71",
+            "budget": "6818",
+            "line_code": "PL.PROFIT",
+            "percent": "19.9",
+            "variance": "1353.71"
+          },
+          {
+            "actual": "8171.71",
+            "budget": "6818",
+            "line_code": "PL.PBT",
+            "percent": "19.9",
+            "variance": "1353.71"
+          },
+          {
+            "actual": "8415.44",
+            "budget": "7038",
+            "line_code": "PL.EBIT",
+            "percent": "19.6",
+            "variance": "1377.44"
+          },
+          {
+            "actual": "31549.82",
+            "budget": "29480",
+            "line_code": "PL.GROSS",
+            "percent": "7.0",
+            "variance": "2069.82"
+          },
+          {
+            "actual": "51417.64",
+            "budget": "49632",
+            "line_code": "PL.REV",
+            "percent": "3.6",
+            "variance": "1785.64"
+          },
+          {
+            "actual": "39006.22",
+            "budget": "36960",
+            "line_code": "PL.REV.GOODS",
+            "percent": "5.5",
+            "variance": "2046.22"
+          },
+          {
+            "actual": "12975.80",
+            "budget": "13200",
+            "line_code": "PL.REV.SERVICES",
+            "percent": "-1.7",
+            "variance": "-224.20"
+          },
+          {
+            "actual": "564.38",
+            "budget": "528",
+            "line_code": "PL.REV.RETURNS",
+            "percent": "-6.9",
+            "variance": "-36.38"
+          },
+          {
+            "actual": "19867.82",
+            "budget": "20152",
+            "line_code": "PL.COGS",
+            "percent": "1.4",
+            "variance": "284.18"
+          },
+          {
+            "actual": "15410.82",
+            "budget": "15840",
+            "line_code": "PL.COGS.MATERIALS",
+            "percent": "2.7",
+            "variance": "429.18"
+          },
+          {
+            "actual": "3587.12",
+            "budget": "3520",
+            "line_code": "PL.COGS.SUBCONTRACT",
+            "percent": "-1.9",
+            "variance": "-67.12"
+          },
+          {
+            "actual": "869.88",
+            "budget": "792",
+            "line_code": "PL.COGS.FREIGHT",
+            "percent": "-9.8",
+            "variance": "-77.88"
+          },
+          {
+            "actual": "22234.38",
+            "budget": "21542",
+            "line_code": "PL.OPEX",
+            "percent": "-3.2",
+            "variance": "-692.38"
+          },
+          {
+            "actual": "15142.09",
+            "budget": "14344",
+            "line_code": "PL.STAFF",
+            "percent": "-5.6",
+            "variance": "-798.09"
+          },
+          {
+            "actual": "13210.22",
+            "budget": "12320",
+            "line_code": "PL.STAFF.WAGES",
+            "percent": "-7.2",
+            "variance": "-890.22"
+          },
+          {
+            "actual": "1383.54",
+            "budget": "1408",
+            "line_code": "PL.STAFF.SOCIAL",
+            "percent": "1.7",
+            "variance": "24.46"
+          },
+          {
+            "actual": "548.33",
+            "budget": "616",
+            "line_code": "PL.STAFF.PENSION",
+            "percent": "11.0",
+            "variance": "67.67"
+          },
+          {
+            "actual": "3658.23",
+            "budget": "3740",
+            "line_code": "PL.PREMISES",
+            "percent": "2.2",
+            "variance": "81.77"
+          },
+          {
+            "actual": "2528.17",
+            "budget": "2640",
+            "line_code": "PL.PREMISES.RENT",
+            "percent": "4.2",
+            "variance": "111.83"
+          },
+          {
+            "actual": "733.82",
+            "budget": "704",
+            "line_code": "PL.PREMISES.RATES",
+            "percent": "-4.2",
+            "variance": "-29.82"
+          },
+          {
+            "actual": "396.24",
+            "budget": "396",
+            "line_code": "PL.PREMISES.UTILITIES",
+            "percent": "-0.1",
+            "variance": "-0.24"
+          },
+          {
+            "actual": "1487.76",
+            "budget": "1496",
+            "line_code": "PL.SELLING",
+            "percent": "0.6",
+            "variance": "8.24"
+          },
+          {
+            "actual": "1052.26",
+            "budget": "1056",
+            "line_code": "PL.SELLING.MARKETING",
+            "percent": "0.4",
+            "variance": "3.74"
+          },
+          {
+            "actual": "435.50",
+            "budget": "440",
+            "line_code": "PL.SELLING.TRAVEL",
+            "percent": "1.0",
+            "variance": "4.50"
+          },
+          {
+            "actual": "1946.30",
+            "budget": "1962",
+            "line_code": "PL.ADMIN",
+            "percent": "0.8",
+            "variance": "15.70"
+          },
+          {
+            "actual": "298.57",
+            "budget": "308",
+            "line_code": "PL.ADMIN.TELECOM",
+            "percent": "3.1",
+            "variance": "9.43"
+          },
+          {
+            "actual": "527.00",
+            "budget": "528",
+            "line_code": "PL.ADMIN.IT",
+            "percent": "0.2",
+            "variance": "1.00"
+          },
+          {
+            "actual": "354.12",
+            "budget": "352",
+            "line_code": "PL.ADMIN.LEGAL",
+            "percent": "-0.6",
+            "variance": "-2.12"
+          },
+          {
+            "actual": "437.14",
+            "budget": "440",
+            "line_code": "PL.ADMIN.AUDIT",
+            "percent": "0.6",
+            "variance": "2.86"
+          },
+          {
+            "actual": "260.69",
+            "budget": "264",
+            "line_code": "PL.ADMIN.INSURANCE",
+            "percent": "1.3",
+            "variance": "3.31"
+          },
+          {
+            "actual": "68.78",
+            "budget": "70",
+            "line_code": "PL.ADMIN.BANK",
+            "percent": "1.7",
+            "variance": "1.22"
+          },
+          {
+            "actual": "900.00",
+            "budget": "900",
+            "line_code": "PL.DA",
+            "percent": "0.0",
+            "variance": "0.00"
+          },
+          {
+            "actual": "900.00",
+            "budget": "900",
+            "line_code": "PL.DA.DEPRECIATION",
+            "percent": "0.0",
+            "variance": "0.00"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.OTHER_OP",
+            "percent": null,
+            "variance": "0"
+          },
+          {
+            "actual": "243.73",
+            "budget": "220",
+            "line_code": "PL.FINANCE",
+            "percent": "-10.8",
+            "variance": "-23.73"
+          },
+          {
+            "actual": "243.73",
+            "budget": "220",
+            "line_code": "PL.FINANCE.INTEREST",
+            "percent": "-10.8",
+            "variance": "-23.73"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.TAX",
+            "percent": null,
+            "variance": "0"
+          }
+        ],
+        "text": "The period shows a profit of £8,172 against a budgeted profit of £6,818, £1,354 (19.9%) better than budget."
+      },
+      {
+        "accounts": [],
+        "edited_by": null,
+        "key": "none",
+        "lines": [
+          {
+            "actual": "51417.64",
+            "budget": "49632",
+            "line_code": "PL.REV",
+            "percent": "3.6",
+            "variance": "1785.64"
+          },
+          {
+            "actual": "19867.82",
+            "budget": "20152",
+            "line_code": "PL.COGS",
+            "percent": "1.4",
+            "variance": "284.18"
+          },
+          {
+            "actual": "15142.09",
+            "budget": "14344",
+            "line_code": "PL.STAFF",
+            "percent": "-5.6",
+            "variance": "-798.09"
+          },
+          {
+            "actual": "3658.23",
+            "budget": "3740",
+            "line_code": "PL.PREMISES",
+            "percent": "2.2",
+            "variance": "81.77"
+          },
+          {
+            "actual": "1487.76",
+            "budget": "1496",
+            "line_code": "PL.SELLING",
+            "percent": "0.6",
+            "variance": "8.24"
+          },
+          {
+            "actual": "1946.30",
+            "budget": "1962",
+            "line_code": "PL.ADMIN",
+            "percent": "0.8",
+            "variance": "15.70"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.RND",
+            "percent": null,
+            "variance": "0"
+          },
+          {
+            "actual": "900.00",
+            "budget": "900",
+            "line_code": "PL.DA",
+            "percent": "0.0",
+            "variance": "0.00"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.OTHER_OP",
+            "percent": null,
+            "variance": "0"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.NON_OP",
+            "percent": null,
+            "variance": "0"
+          },
+          {
+            "actual": "243.73",
+            "budget": "220",
+            "line_code": "PL.FINANCE",
+            "percent": "-10.8",
+            "variance": "-23.73"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.TAX",
+            "percent": null,
+            "variance": "0"
+          }
+        ],
+        "text": "No individual line moved from budget by more than the materiality threshold. The largest differences were in Revenue (£1,786 (3.6%) better), Staff costs (£798 (5.6%) worse), Cost of sales (£284 (1.4%) better)."
+      }
+    ],
+    "year_to_date": [
+      {
+        "accounts": [],
+        "edited_by": null,
+        "key": "PL.PROFIT",
+        "lines": [
+          {
+            "actual": "41736.63",
+            "budget": "37596",
+            "line_code": "PL.PROFIT",
+            "percent": "11.0",
+            "variance": "4140.63"
+          },
+          {
+            "actual": "41736.63",
+            "budget": "37596",
+            "line_code": "PL.PBT",
+            "percent": "11.0",
+            "variance": "4140.63"
+          },
+          {
+            "actual": "42934.24",
+            "budget": "38796",
+            "line_code": "PL.EBIT",
+            "percent": "10.7",
+            "variance": "4138.24"
+          },
+          {
+            "actual": "163800.75",
+            "budget": "160800",
+            "line_code": "PL.GROSS",
+            "percent": "1.9",
+            "variance": "3000.75"
+          },
+          {
+            "actual": "280401.08",
+            "budget": "270720",
+            "line_code": "PL.REV",
+            "percent": "3.6",
+            "variance": "9681.08"
+          },
+          {
+            "actual": "212569.75",
+            "budget": "201600",
+            "line_code": "PL.REV.GOODS",
+            "percent": "5.4",
+            "variance": "10969.75"
+          },
+          {
+            "actual": "70753.98",
+            "budget": "72000",
+            "line_code": "PL.REV.SERVICES",
+            "percent": "-1.7",
+            "variance": "-1246.02"
+          },
+          {
+            "actual": "2922.65",
+            "budget": "2880",
+            "line_code": "PL.REV.RETURNS",
+            "percent": "-1.5",
+            "variance": "-42.65"
+          },
+          {
+            "actual": "116600.33",
+            "budget": "109920",
+            "line_code": "PL.COGS",
+            "percent": "-6.1",
+            "variance": "-6680.33"
+          },
+          {
+            "actual": "92194.27",
+            "budget": "86400",
+            "line_code": "PL.COGS.MATERIALS",
+            "percent": "-6.7",
+            "variance": "-5794.27"
+          },
+          {
+            "actual": "20104.04",
+            "budget": "19200",
+            "line_code": "PL.COGS.SUBCONTRACT",
+            "percent": "-4.7",
+            "variance": "-904.04"
+          },
+          {
+            "actual": "4302.02",
+            "budget": "4320",
+            "line_code": "PL.COGS.FREIGHT",
+            "percent": "0.4",
+            "variance": "17.98"
+          },
+          {
+            "actual": "116366.51",
+            "budget": "117504",
+            "line_code": "PL.OPEX",
+            "percent": "1.0",
+            "variance": "1137.49"
+          },
+          {
+            "actual": "77614.11",
+            "budget": "78240",
+            "line_code": "PL.STAFF",
+            "percent": "0.8",
+            "variance": "625.89"
+          },
+          {
+            "actual": "66646.33",
+            "budget": "67200",
+            "line_code": "PL.STAFF.WAGES",
+            "percent": "0.8",
+            "variance": "553.67"
+          },
+          {
+            "actual": "7712.87",
+            "budget": "7680",
+            "line_code": "PL.STAFF.SOCIAL",
+            "percent": "-0.4",
+            "variance": "-32.87"
+          },
+          {
+            "actual": "3254.91",
+            "budget": "3360",
+            "line_code": "PL.STAFF.PENSION",
+            "percent": "3.1",
+            "variance": "105.09"
+          },
+          {
+            "actual": "19889.91",
+            "budget": "20400",
+            "line_code": "PL.PREMISES",
+            "percent": "2.5",
+            "variance": "510.09"
+          },
+          {
+            "actual": "13980.06",
+            "budget": "14400",
+            "line_code": "PL.PREMISES.RENT",
+            "percent": "2.9",
+            "variance": "419.94"
+          },
+          {
+            "actual": "3835.14",
+            "budget": "3840",
+            "line_code": "PL.PREMISES.RATES",
+            "percent": "0.1",
+            "variance": "4.86"
+          },
+          {
+            "actual": "2074.71",
+            "budget": "2160",
+            "line_code": "PL.PREMISES.UTILITIES",
+            "percent": "3.9",
+            "variance": "85.29"
+          },
+          {
+            "actual": "8178.09",
+            "budget": "8160",
+            "line_code": "PL.SELLING",
+            "percent": "-0.2",
+            "variance": "-18.09"
+          },
+          {
+            "actual": "5760.30",
+            "budget": "5760",
+            "line_code": "PL.SELLING.MARKETING",
+            "percent": "0.0",
+            "variance": "-0.30"
+          },
+          {
+            "actual": "2417.79",
+            "budget": "2400",
+            "line_code": "PL.SELLING.TRAVEL",
+            "percent": "-0.7",
+            "variance": "-17.79"
+          },
+          {
+            "actual": "10684.40",
+            "budget": "10704",
+            "line_code": "PL.ADMIN",
+            "percent": "0.2",
+            "variance": "19.60"
+          },
+          {
+            "actual": "1642.50",
+            "budget": "1680",
+            "line_code": "PL.ADMIN.TELECOM",
+            "percent": "2.2",
+            "variance": "37.50"
+          },
+          {
+            "actual": "2847.98",
+            "budget": "2880",
+            "line_code": "PL.ADMIN.IT",
+            "percent": "1.1",
+            "variance": "32.02"
+          },
+          {
+            "actual": "1974.34",
+            "budget": "1920",
+            "line_code": "PL.ADMIN.LEGAL",
+            "percent": "-2.8",
+            "variance": "-54.34"
+          },
+          {
+            "actual": "2423.07",
+            "budget": "2400",
+            "line_code": "PL.ADMIN.AUDIT",
+            "percent": "-1.0",
+            "variance": "-23.07"
+          },
+          {
+            "actual": "1416.24",
+            "budget": "1440",
+            "line_code": "PL.ADMIN.INSURANCE",
+            "percent": "1.6",
+            "variance": "23.76"
+          },
+          {
+            "actual": "380.27",
+            "budget": "384",
+            "line_code": "PL.ADMIN.BANK",
+            "percent": "1.0",
+            "variance": "3.73"
+          },
+          {
+            "actual": "4500.00",
+            "budget": "4500",
+            "line_code": "PL.DA",
+            "percent": "0.0",
+            "variance": "0.00"
+          },
+          {
+            "actual": "4500.00",
+            "budget": "4500",
+            "line_code": "PL.DA.DEPRECIATION",
+            "percent": "0.0",
+            "variance": "0.00"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.OTHER_OP",
+            "percent": null,
+            "variance": "0"
+          },
+          {
+            "actual": "1197.61",
+            "budget": "1200",
+            "line_code": "PL.FINANCE",
+            "percent": "0.2",
+            "variance": "2.39"
+          },
+          {
+            "actual": "1197.61",
+            "budget": "1200",
+            "line_code": "PL.FINANCE.INTEREST",
+            "percent": "0.2",
+            "variance": "2.39"
+          },
+          {
+            "actual": "0",
+            "budget": "0",
+            "line_code": "PL.TAX",
+            "percent": null,
+            "variance": "0"
+          }
+        ],
+        "text": "The period shows a profit of £41,737 against a budgeted profit of £37,596, £4,141 (11.0%) better than budget."
+      },
+      {
+        "accounts": [
+          {
+            "account_code": "5000",
+            "actual": "92194.27",
+            "budget": "86400",
+            "ledger": "main",
+            "line_code": "PL.COGS.MATERIALS"
+          },
+          {
+            "account_code": "6000",
+            "actual": "20104.04",
+            "budget": "19200",
+            "ledger": "main",
+            "line_code": "PL.COGS.SUBCONTRACT"
+          },
+          {
+            "account_code": "5100",
+            "actual": "4302.02",
+            "budget": "4320",
+            "ledger": "main",
+            "line_code": "PL.COGS.FREIGHT"
+          }
+        ],
+        "edited_by": null,
+        "key": "PL.COGS",
+        "lines": [
+          {
+            "actual": "116600.33",
+            "budget": "109920",
+            "line_code": "PL.COGS",
+            "percent": "-6.1",
+            "variance": "-6680.33"
+          },
+          {
+            "actual": "92194.27",
+            "budget": "86400",
+            "line_code": "PL.COGS.MATERIALS",
+            "percent": "-6.7",
+            "variance": "-5794.27"
+          },
+          {
+            "actual": "20104.04",
+            "budget": "19200",
+            "line_code": "PL.COGS.SUBCONTRACT",
+            "percent": "-4.7",
+            "variance": "-904.04"
+          },
+          {
+            "actual": "4302.02",
+            "budget": "4320",
+            "line_code": "PL.COGS.FREIGHT",
+            "percent": "0.4",
+            "variance": "17.98"
+          }
+        ],
+        "text": "Cost of sales was £116,600 against a budget of £109,920, £6,680 (6.1%) worse than budget, mostly Materials and goods purchased (£5,794)."
+      }
+    ]
+  },
+  "prepared_by": "Sam Patel",
+  "reporting": "2026-08",
+  "statements": {
+    "actual_by_month": {
+      "2026-04": {
+        "PL.ADMIN": "2148.60",
+        "PL.ADMIN.AUDIT": "481.86",
+        "PL.ADMIN.BANK": "75.41",
+        "PL.ADMIN.INSURANCE": "283.81",
+        "PL.ADMIN.IT": "582.60",
+        "PL.ADMIN.LEGAL": "384.68",
+        "PL.ADMIN.TELECOM": "340.24",
+        "PL.COGS": "24132.94",
+        "PL.COGS.FREIGHT": "856.40",
+        "PL.COGS.MATERIALS": "18994.28",
+        "PL.COGS.SUBCONTRACT": "4282.26",
+        "PL.DA": "900.00",
+        "PL.DA.DEPRECIATION": "900.00",
+        "PL.EBIT": "-12139.99",
+        "PL.FINANCE": "245.06",
+        "PL.FINANCE.INTEREST": "245.06",
+        "PL.GROSS": "-35809.68",
+        "PL.OPEX": "22769.69",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-11894.93",
+        "PL.PREMISES": "4075.20",
+        "PL.PREMISES.RATES": "770.92",
+        "PL.PREMISES.RENT": "2903.30",
+        "PL.PREMISES.UTILITIES": "400.98",
+        "PL.PROFIT": "-11894.93",
+        "PL.REV": "-59942.62",
+        "PL.REV.GOODS": "-45597.90",
+        "PL.REV.RETURNS": "600.51",
+        "PL.REV.SERVICES": "-14945.23",
+        "PL.SELLING": "1741.18",
+        "PL.SELLING.MARKETING": "1260.81",
+        "PL.SELLING.TRAVEL": "480.37",
+        "PL.STAFF": "14804.71",
+        "PL.STAFF.PENSION": "730.51",
+        "PL.STAFF.SOCIAL": "1682.13",
+        "PL.STAFF.WAGES": "12392.07",
+        "PL.TAX": "0"
+      },
+      "2026-05": {
+        "PL.ADMIN": "2166.02",
+        "PL.ADMIN.AUDIT": "511.57",
+        "PL.ADMIN.BANK": "80.51",
+        "PL.ADMIN.INSURANCE": "278.00",
+        "PL.ADMIN.IT": "569.56",
+        "PL.ADMIN.LEGAL": "396.84",
+        "PL.ADMIN.TELECOM": "329.54",
+        "PL.COGS": "22671.46",
+        "PL.COGS.FREIGHT": "804.28",
+        "PL.COGS.MATERIALS": "18058.31",
+        "PL.COGS.SUBCONTRACT": "3808.87",
+        "PL.DA": "900.00",
+        "PL.DA.DEPRECIATION": "900.00",
+        "PL.EBIT": "-8232.02",
+        "PL.FINANCE": "226.45",
+        "PL.FINANCE.INTEREST": "226.45",
+        "PL.GROSS": "-32518.83",
+        "PL.OPEX": "23386.81",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-8005.57",
+        "PL.PREMISES": "4033.16",
+        "PL.PREMISES.RATES": "765.00",
+        "PL.PREMISES.RENT": "2864.79",
+        "PL.PREMISES.UTILITIES": "403.37",
+        "PL.PROFIT": "-8005.57",
+        "PL.REV": "-55190.29",
+        "PL.REV.GOODS": "-42299.72",
+        "PL.REV.RETURNS": "586.87",
+        "PL.REV.SERVICES": "-13477.44",
+        "PL.SELLING": "1623.97",
+        "PL.SELLING.MARKETING": "1140.12",
+        "PL.SELLING.TRAVEL": "483.85",
+        "PL.STAFF": "15563.66",
+        "PL.STAFF.PENSION": "645.62",
+        "PL.STAFF.SOCIAL": "1478.34",
+        "PL.STAFF.WAGES": "13439.70",
+        "PL.TAX": "0"
+      },
+      "2026-06": {
+        "PL.ADMIN": "2299.07",
+        "PL.ADMIN.AUDIT": "493.52",
+        "PL.ADMIN.BANK": "78.51",
+        "PL.ADMIN.INSURANCE": "304.36",
+        "PL.ADMIN.IT": "629.34",
+        "PL.ADMIN.LEGAL": "439.59",
+        "PL.ADMIN.TELECOM": "353.75",
+        "PL.COGS": "25556.36",
+        "PL.COGS.FREIGHT": "867.80",
+        "PL.COGS.MATERIALS": "20034.42",
+        "PL.COGS.SUBCONTRACT": "4654.14",
+        "PL.DA": "900.00",
+        "PL.DA.DEPRECIATION": "900.00",
+        "PL.EBIT": "-6845.81",
+        "PL.FINANCE": "249.20",
+        "PL.FINANCE.INTEREST": "249.20",
+        "PL.GROSS": "-32614.79",
+        "PL.OPEX": "24868.98",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-6596.61",
+        "PL.PREMISES": "4151.68",
+        "PL.PREMISES.RATES": "813.98",
+        "PL.PREMISES.RENT": "2849.20",
+        "PL.PREMISES.UTILITIES": "488.50",
+        "PL.PROFIT": "-6596.61",
+        "PL.REV": "-58171.15",
+        "PL.REV.GOODS": "-43028.98",
+        "PL.REV.RETURNS": "607.59",
+        "PL.REV.SERVICES": "-15749.76",
+        "PL.SELLING": "1636.25",
+        "PL.SELLING.MARKETING": "1137.64",
+        "PL.SELLING.TRAVEL": "498.61",
+        "PL.STAFF": "16781.98",
+        "PL.STAFF.PENSION": "648.47",
+        "PL.STAFF.SOCIAL": "1492.66",
+        "PL.STAFF.WAGES": "14640.85",
+        "PL.TAX": "0"
+      },
+      "2026-07": {
+        "PL.ADMIN": "2124.41",
+        "PL.ADMIN.AUDIT": "498.98",
+        "PL.ADMIN.BANK": "77.06",
+        "PL.ADMIN.INSURANCE": "289.38",
+        "PL.ADMIN.IT": "539.48",
+        "PL.ADMIN.LEGAL": "399.11",
+        "PL.ADMIN.TELECOM": "320.40",
+        "PL.COGS": "24371.75",
+        "PL.COGS.FREIGHT": "903.66",
+        "PL.COGS.MATERIALS": "19696.44",
+        "PL.COGS.SUBCONTRACT": "3771.65",
+        "PL.DA": "900.00",
+        "PL.DA.DEPRECIATION": "900.00",
+        "PL.EBIT": "-7300.98",
+        "PL.FINANCE": "233.17",
+        "PL.FINANCE.INTEREST": "233.17",
+        "PL.GROSS": "-31307.63",
+        "PL.OPEX": "23106.65",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-7067.81",
+        "PL.PREMISES": "3971.64",
+        "PL.PREMISES.RATES": "751.42",
+        "PL.PREMISES.RENT": "2834.60",
+        "PL.PREMISES.UTILITIES": "385.62",
+        "PL.PROFIT": "-7067.81",
+        "PL.REV": "-55679.38",
+        "PL.REV.GOODS": "-42636.93",
+        "PL.REV.RETURNS": "563.30",
+        "PL.REV.SERVICES": "-13605.75",
+        "PL.SELLING": "1688.93",
+        "PL.SELLING.MARKETING": "1169.47",
+        "PL.SELLING.TRAVEL": "519.46",
+        "PL.STAFF": "15321.67",
+        "PL.STAFF.PENSION": "681.98",
+        "PL.STAFF.SOCIAL": "1676.20",
+        "PL.STAFF.WAGES": "12963.49",
+        "PL.TAX": "0"
+      },
+      "2026-08": {
+        "PL.ADMIN": "1946.30",
+        "PL.ADMIN.AUDIT": "437.14",
+        "PL.ADMIN.BANK": "68.78",
+        "PL.ADMIN.INSURANCE": "260.69",
+        "PL.ADMIN.IT": "527.00",
+        "PL.ADMIN.LEGAL": "354.12",
+        "PL.ADMIN.TELECOM": "298.57",
+        "PL.COGS": "19867.82",
+        "PL.COGS.FREIGHT": "869.88",
+        "PL.COGS.MATERIALS": "15410.82",
+        "PL.COGS.SUBCONTRACT": "3587.12",
+        "PL.DA": "900.00",
+        "PL.DA.DEPRECIATION": "900.00",
+        "PL.EBIT": "-8415.44",
+        "PL.FINANCE": "243.73",
+        "PL.FINANCE.INTEREST": "243.73",
+        "PL.GROSS": "-31549.82",
+        "PL.OPEX": "22234.38",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-8171.71",
+        "PL.PREMISES": "3658.23",
+        "PL.PREMISES.RATES": "733.82",
+        "PL.PREMISES.RENT": "2528.17",
+        "PL.PREMISES.UTILITIES": "396.24",
+        "PL.PROFIT": "-8171.71",
+        "PL.REV": "-51417.64",
+        "PL.REV.GOODS": "-39006.22",
+        "PL.REV.RETURNS": "564.38",
+        "PL.REV.SERVICES": "-12975.80",
+        "PL.SELLING": "1487.76",
+        "PL.SELLING.MARKETING": "1052.26",
+        "PL.SELLING.TRAVEL": "435.50",
+        "PL.STAFF": "15142.09",
+        "PL.STAFF.PENSION": "548.33",
+        "PL.STAFF.SOCIAL": "1383.54",
+        "PL.STAFF.WAGES": "13210.22",
+        "PL.TAX": "0"
+      }
+    },
+    "balance_check": "0.00",
+    "balance_sheet": {
+      "BS.ASSETS": "131937.79",
+      "BS.CA": "112437.79",
+      "BS.CA.BANK": "60396.98",
+      "BS.CA.RECEIVABLES": "52040.81",
+      "BS.CL": "-25701.16",
+      "BS.CL.PAYABLES": "-15888.06",
+      "BS.CL.VAT": "-9813.10",
+      "BS.EQUITY": "-37000.00",
+      "BS.EQUITY.RETAINED": "-36000.00",
+      "BS.EQUITY.SHARE_CAPITAL": "-1000.00",
+      "BS.LIABILITIES": "-53201.16",
+      "BS.NCA": "19500.00",
+      "BS.NCA.ACC_DEPRECIATION": "-16500.00",
+      "BS.NCA.FIXTURES": "36000.00",
+      "BS.NCL": "-27500.00",
+      "BS.NCL.BORROWINGS": "-27500.00",
+      "BS.NET_ASSETS": "78736.63"
+    },
+    "budget_by_month": {
+      "2026-04": {
+        "PL.ADMIN": "2230",
+        "PL.ADMIN.AUDIT": "500",
+        "PL.ADMIN.BANK": "80",
+        "PL.ADMIN.INSURANCE": "300",
+        "PL.ADMIN.IT": "600",
+        "PL.ADMIN.LEGAL": "400",
+        "PL.ADMIN.TELECOM": "350",
+        "PL.COGS": "22900",
+        "PL.COGS.FREIGHT": "900",
+        "PL.COGS.MATERIALS": "18000",
+        "PL.COGS.SUBCONTRACT": "4000",
+        "PL.DA": "900",
+        "PL.DA.DEPRECIATION": "900",
+        "PL.EBIT": "-8120",
+        "PL.FINANCE": "250",
+        "PL.FINANCE.INTEREST": "250",
+        "PL.GROSS": "-33500",
+        "PL.OPEX": "24480",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-7870",
+        "PL.PREMISES": "4250",
+        "PL.PREMISES.RATES": "800",
+        "PL.PREMISES.RENT": "3000",
+        "PL.PREMISES.UTILITIES": "450",
+        "PL.PROFIT": "-7870",
+        "PL.REV": "-56400",
+        "PL.REV.GOODS": "-42000",
+        "PL.REV.RETURNS": "600",
+        "PL.REV.SERVICES": "-15000",
+        "PL.SELLING": "1700",
+        "PL.SELLING.MARKETING": "1200",
+        "PL.SELLING.TRAVEL": "500",
+        "PL.STAFF": "16300",
+        "PL.STAFF.PENSION": "700",
+        "PL.STAFF.SOCIAL": "1600",
+        "PL.STAFF.WAGES": "14000",
+        "PL.TAX": "0"
+      },
+      "2026-05": {
+        "PL.ADMIN": "2141",
+        "PL.ADMIN.AUDIT": "480",
+        "PL.ADMIN.BANK": "77",
+        "PL.ADMIN.INSURANCE": "288",
+        "PL.ADMIN.IT": "576",
+        "PL.ADMIN.LEGAL": "384",
+        "PL.ADMIN.TELECOM": "336",
+        "PL.COGS": "21984",
+        "PL.COGS.FREIGHT": "864",
+        "PL.COGS.MATERIALS": "17280",
+        "PL.COGS.SUBCONTRACT": "3840",
+        "PL.DA": "900",
+        "PL.DA.DEPRECIATION": "900",
+        "PL.EBIT": "-7759",
+        "PL.FINANCE": "240",
+        "PL.FINANCE.INTEREST": "240",
+        "PL.GROSS": "-32160",
+        "PL.OPEX": "23501",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-7519",
+        "PL.PREMISES": "4080",
+        "PL.PREMISES.RATES": "768",
+        "PL.PREMISES.RENT": "2880",
+        "PL.PREMISES.UTILITIES": "432",
+        "PL.PROFIT": "-7519",
+        "PL.REV": "-54144",
+        "PL.REV.GOODS": "-40320",
+        "PL.REV.RETURNS": "576",
+        "PL.REV.SERVICES": "-14400",
+        "PL.SELLING": "1632",
+        "PL.SELLING.MARKETING": "1152",
+        "PL.SELLING.TRAVEL": "480",
+        "PL.STAFF": "15648",
+        "PL.STAFF.PENSION": "672",
+        "PL.STAFF.SOCIAL": "1536",
+        "PL.STAFF.WAGES": "13440",
+        "PL.TAX": "0"
+      },
+      "2026-06": {
+        "PL.ADMIN": "2319",
+        "PL.ADMIN.AUDIT": "520",
+        "PL.ADMIN.BANK": "83",
+        "PL.ADMIN.INSURANCE": "312",
+        "PL.ADMIN.IT": "624",
+        "PL.ADMIN.LEGAL": "416",
+        "PL.ADMIN.TELECOM": "364",
+        "PL.COGS": "23816",
+        "PL.COGS.FREIGHT": "936",
+        "PL.COGS.MATERIALS": "18720",
+        "PL.COGS.SUBCONTRACT": "4160",
+        "PL.DA": "900",
+        "PL.DA.DEPRECIATION": "900",
+        "PL.EBIT": "-8481",
+        "PL.FINANCE": "260",
+        "PL.FINANCE.INTEREST": "260",
+        "PL.GROSS": "-34840",
+        "PL.OPEX": "25459",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-8221",
+        "PL.PREMISES": "4420",
+        "PL.PREMISES.RATES": "832",
+        "PL.PREMISES.RENT": "3120",
+        "PL.PREMISES.UTILITIES": "468",
+        "PL.PROFIT": "-8221",
+        "PL.REV": "-58656",
+        "PL.REV.GOODS": "-43680",
+        "PL.REV.RETURNS": "624",
+        "PL.REV.SERVICES": "-15600",
+        "PL.SELLING": "1768",
+        "PL.SELLING.MARKETING": "1248",
+        "PL.SELLING.TRAVEL": "520",
+        "PL.STAFF": "16952",
+        "PL.STAFF.PENSION": "728",
+        "PL.STAFF.SOCIAL": "1664",
+        "PL.STAFF.WAGES": "14560",
+        "PL.TAX": "0"
+      },
+      "2026-07": {
+        "PL.ADMIN": "2052",
+        "PL.ADMIN.AUDIT": "460",
+        "PL.ADMIN.BANK": "74",
+        "PL.ADMIN.INSURANCE": "276",
+        "PL.ADMIN.IT": "552",
+        "PL.ADMIN.LEGAL": "368",
+        "PL.ADMIN.TELECOM": "322",
+        "PL.COGS": "21068",
+        "PL.COGS.FREIGHT": "828",
+        "PL.COGS.MATERIALS": "16560",
+        "PL.COGS.SUBCONTRACT": "3680",
+        "PL.DA": "900",
+        "PL.DA.DEPRECIATION": "900",
+        "PL.EBIT": "-7398",
+        "PL.FINANCE": "230",
+        "PL.FINANCE.INTEREST": "230",
+        "PL.GROSS": "-30820",
+        "PL.OPEX": "22522",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-7168",
+        "PL.PREMISES": "3910",
+        "PL.PREMISES.RATES": "736",
+        "PL.PREMISES.RENT": "2760",
+        "PL.PREMISES.UTILITIES": "414",
+        "PL.PROFIT": "-7168",
+        "PL.REV": "-51888",
+        "PL.REV.GOODS": "-38640",
+        "PL.REV.RETURNS": "552",
+        "PL.REV.SERVICES": "-13800",
+        "PL.SELLING": "1564",
+        "PL.SELLING.MARKETING": "1104",
+        "PL.SELLING.TRAVEL": "460",
+        "PL.STAFF": "14996",
+        "PL.STAFF.PENSION": "644",
+        "PL.STAFF.SOCIAL": "1472",
+        "PL.STAFF.WAGES": "12880",
+        "PL.TAX": "0"
+      },
+      "2026-08": {
+        "PL.ADMIN": "1962",
+        "PL.ADMIN.AUDIT": "440",
+        "PL.ADMIN.BANK": "70",
+        "PL.ADMIN.INSURANCE": "264",
+        "PL.ADMIN.IT": "528",
+        "PL.ADMIN.LEGAL": "352",
+        "PL.ADMIN.TELECOM": "308",
+        "PL.COGS": "20152",
+        "PL.COGS.FREIGHT": "792",
+        "PL.COGS.MATERIALS": "15840",
+        "PL.COGS.SUBCONTRACT": "3520",
+        "PL.DA": "900",
+        "PL.DA.DEPRECIATION": "900",
+        "PL.EBIT": "-7038",
+        "PL.FINANCE": "220",
+        "PL.FINANCE.INTEREST": "220",
+        "PL.GROSS": "-29480",
+        "PL.OPEX": "21542",
+        "PL.OTHER_OP": "0",
+        "PL.PBT": "-6818",
+        "PL.PREMISES": "3740",
+        "PL.PREMISES.RATES": "704",
+        "PL.PREMISES.RENT": "2640",
+        "PL.PREMISES.UTILITIES": "396",
+        "PL.PROFIT": "-6818",
+        "PL.REV": "-49632",
+        "PL.REV.GOODS": "-36960",
+        "PL.REV.RETURNS": "528",
+        "PL.REV.SERVICES": "-13200",
+        "PL.SELLING": "1496",
+        "PL.SELLING.MARKETING": "1056",
+        "PL.SELLING.TRAVEL": "440",
+        "PL.STAFF": "14344",
+        "PL.STAFF.PENSION": "616",
+        "PL.STAFF.SOCIAL": "1408",
+        "PL.STAFF.WAGES": "12320",
+        "PL.TAX": "0"
+      }
+    },
+    "months": [
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08"
+    ],
+    "reporting_month": {
+      "PL.ADMIN": {
+        "actual": "1946.30",
+        "budget": "1962",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.8",
+        "variance": "-15.70"
+      },
+      "PL.ADMIN.AUDIT": {
+        "actual": "437.14",
+        "budget": "440",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.6",
+        "variance": "-2.86"
+      },
+      "PL.ADMIN.BANK": {
+        "actual": "68.78",
+        "budget": "70",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.7",
+        "variance": "-1.22"
+      },
+      "PL.ADMIN.INSURANCE": {
+        "actual": "260.69",
+        "budget": "264",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.3",
+        "variance": "-3.31"
+      },
+      "PL.ADMIN.IT": {
+        "actual": "527.00",
+        "budget": "528",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.2",
+        "variance": "-1.00"
+      },
+      "PL.ADMIN.LEGAL": {
+        "actual": "354.12",
+        "budget": "352",
+        "favourable": false,
+        "material": false,
+        "percent": "0.6",
+        "variance": "2.12"
+      },
+      "PL.ADMIN.TELECOM": {
+        "actual": "298.57",
+        "budget": "308",
+        "favourable": true,
+        "material": false,
+        "percent": "-3.1",
+        "variance": "-9.43"
+      },
+      "PL.COGS": {
+        "actual": "19867.82",
+        "budget": "20152",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.4",
+        "variance": "-284.18"
+      },
+      "PL.COGS.FREIGHT": {
+        "actual": "869.88",
+        "budget": "792",
+        "favourable": false,
+        "material": false,
+        "percent": "9.8",
+        "variance": "77.88"
+      },
+      "PL.COGS.MATERIALS": {
+        "actual": "15410.82",
+        "budget": "15840",
+        "favourable": true,
+        "material": false,
+        "percent": "-2.7",
+        "variance": "-429.18"
+      },
+      "PL.COGS.SUBCONTRACT": {
+        "actual": "3587.12",
+        "budget": "3520",
+        "favourable": false,
+        "material": false,
+        "percent": "1.9",
+        "variance": "67.12"
+      },
+      "PL.DA": {
+        "actual": "900.00",
+        "budget": "900",
+        "favourable": null,
+        "material": false,
+        "percent": "0.0",
+        "variance": "0.00"
+      },
+      "PL.DA.DEPRECIATION": {
+        "actual": "900.00",
+        "budget": "900",
+        "favourable": null,
+        "material": false,
+        "percent": "0.0",
+        "variance": "0.00"
+      },
+      "PL.EBIT": {
+        "actual": "-8415.44",
+        "budget": "-7038",
+        "favourable": true,
+        "material": false,
+        "percent": "-19.6",
+        "variance": "-1377.44"
+      },
+      "PL.FINANCE": {
+        "actual": "243.73",
+        "budget": "220",
+        "favourable": false,
+        "material": false,
+        "percent": "10.8",
+        "variance": "23.73"
+      },
+      "PL.FINANCE.INTEREST": {
+        "actual": "243.73",
+        "budget": "220",
+        "favourable": false,
+        "material": false,
+        "percent": "10.8",
+        "variance": "23.73"
+      },
+      "PL.GROSS": {
+        "actual": "-31549.82",
+        "budget": "-29480",
+        "favourable": true,
+        "material": false,
+        "percent": "-7.0",
+        "variance": "-2069.82"
+      },
+      "PL.OPEX": {
+        "actual": "22234.38",
+        "budget": "21542",
+        "favourable": false,
+        "material": false,
+        "percent": "3.2",
+        "variance": "692.38"
+      },
+      "PL.OTHER_OP": {
+        "actual": "0",
+        "budget": "0",
+        "favourable": null,
+        "material": false,
+        "percent": null,
+        "variance": "0"
+      },
+      "PL.PBT": {
+        "actual": "-8171.71",
+        "budget": "-6818",
+        "favourable": true,
+        "material": false,
+        "percent": "-19.9",
+        "variance": "-1353.71"
+      },
+      "PL.PREMISES": {
+        "actual": "3658.23",
+        "budget": "3740",
+        "favourable": true,
+        "material": false,
+        "percent": "-2.2",
+        "variance": "-81.77"
+      },
+      "PL.PREMISES.RATES": {
+        "actual": "733.82",
+        "budget": "704",
+        "favourable": false,
+        "material": false,
+        "percent": "4.2",
+        "variance": "29.82"
+      },
+      "PL.PREMISES.RENT": {
+        "actual": "2528.17",
+        "budget": "2640",
+        "favourable": true,
+        "material": false,
+        "percent": "-4.2",
+        "variance": "-111.83"
+      },
+      "PL.PREMISES.UTILITIES": {
+        "actual": "396.24",
+        "budget": "396",
+        "favourable": false,
+        "material": false,
+        "percent": "0.1",
+        "variance": "0.24"
+      },
+      "PL.PROFIT": {
+        "actual": "-8171.71",
+        "budget": "-6818",
+        "favourable": true,
+        "material": false,
+        "percent": "-19.9",
+        "variance": "-1353.71"
+      },
+      "PL.REV": {
+        "actual": "-51417.64",
+        "budget": "-49632",
+        "favourable": true,
+        "material": false,
+        "percent": "-3.6",
+        "variance": "-1785.64"
+      },
+      "PL.REV.GOODS": {
+        "actual": "-39006.22",
+        "budget": "-36960",
+        "favourable": true,
+        "material": false,
+        "percent": "-5.5",
+        "variance": "-2046.22"
+      },
+      "PL.REV.RETURNS": {
+        "actual": "564.38",
+        "budget": "528",
+        "favourable": false,
+        "material": false,
+        "percent": "6.9",
+        "variance": "36.38"
+      },
+      "PL.REV.SERVICES": {
+        "actual": "-12975.80",
+        "budget": "-13200",
+        "favourable": false,
+        "material": false,
+        "percent": "1.7",
+        "variance": "224.20"
+      },
+      "PL.SELLING": {
+        "actual": "1487.76",
+        "budget": "1496",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.6",
+        "variance": "-8.24"
+      },
+      "PL.SELLING.MARKETING": {
+        "actual": "1052.26",
+        "budget": "1056",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.4",
+        "variance": "-3.74"
+      },
+      "PL.SELLING.TRAVEL": {
+        "actual": "435.50",
+        "budget": "440",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.0",
+        "variance": "-4.50"
+      },
+      "PL.STAFF": {
+        "actual": "15142.09",
+        "budget": "14344",
+        "favourable": false,
+        "material": false,
+        "percent": "5.6",
+        "variance": "798.09"
+      },
+      "PL.STAFF.PENSION": {
+        "actual": "548.33",
+        "budget": "616",
+        "favourable": true,
+        "material": false,
+        "percent": "-11.0",
+        "variance": "-67.67"
+      },
+      "PL.STAFF.SOCIAL": {
+        "actual": "1383.54",
+        "budget": "1408",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.7",
+        "variance": "-24.46"
+      },
+      "PL.STAFF.WAGES": {
+        "actual": "13210.22",
+        "budget": "12320",
+        "favourable": false,
+        "material": false,
+        "percent": "7.2",
+        "variance": "890.22"
+      },
+      "PL.TAX": {
+        "actual": "0",
+        "budget": "0",
+        "favourable": null,
+        "material": false,
+        "percent": null,
+        "variance": "0"
+      }
+    },
+    "year_to_date": {
+      "PL.ADMIN": {
+        "actual": "10684.40",
+        "budget": "10704",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.2",
+        "variance": "-19.60"
+      },
+      "PL.ADMIN.AUDIT": {
+        "actual": "2423.07",
+        "budget": "2400",
+        "favourable": false,
+        "material": false,
+        "percent": "1.0",
+        "variance": "23.07"
+      },
+      "PL.ADMIN.BANK": {
+        "actual": "380.27",
+        "budget": "384",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.0",
+        "variance": "-3.73"
+      },
+      "PL.ADMIN.INSURANCE": {
+        "actual": "1416.24",
+        "budget": "1440",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.6",
+        "variance": "-23.76"
+      },
+      "PL.ADMIN.IT": {
+        "actual": "2847.98",
+        "budget": "2880",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.1",
+        "variance": "-32.02"
+      },
+      "PL.ADMIN.LEGAL": {
+        "actual": "1974.34",
+        "budget": "1920",
+        "favourable": false,
+        "material": false,
+        "percent": "2.8",
+        "variance": "54.34"
+      },
+      "PL.ADMIN.TELECOM": {
+        "actual": "1642.50",
+        "budget": "1680",
+        "favourable": true,
+        "material": false,
+        "percent": "-2.2",
+        "variance": "-37.50"
+      },
+      "PL.COGS": {
+        "actual": "116600.33",
+        "budget": "109920",
+        "favourable": false,
+        "material": true,
+        "percent": "6.1",
+        "variance": "6680.33"
+      },
+      "PL.COGS.FREIGHT": {
+        "actual": "4302.02",
+        "budget": "4320",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.4",
+        "variance": "-17.98"
+      },
+      "PL.COGS.MATERIALS": {
+        "actual": "92194.27",
+        "budget": "86400",
+        "favourable": false,
+        "material": true,
+        "percent": "6.7",
+        "variance": "5794.27"
+      },
+      "PL.COGS.SUBCONTRACT": {
+        "actual": "20104.04",
+        "budget": "19200",
+        "favourable": false,
+        "material": false,
+        "percent": "4.7",
+        "variance": "904.04"
+      },
+      "PL.DA": {
+        "actual": "4500.00",
+        "budget": "4500",
+        "favourable": null,
+        "material": false,
+        "percent": "0.0",
+        "variance": "0.00"
+      },
+      "PL.DA.DEPRECIATION": {
+        "actual": "4500.00",
+        "budget": "4500",
+        "favourable": null,
+        "material": false,
+        "percent": "0.0",
+        "variance": "0.00"
+      },
+      "PL.EBIT": {
+        "actual": "-42934.24",
+        "budget": "-38796",
+        "favourable": true,
+        "material": true,
+        "percent": "-10.7",
+        "variance": "-4138.24"
+      },
+      "PL.FINANCE": {
+        "actual": "1197.61",
+        "budget": "1200",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.2",
+        "variance": "-2.39"
+      },
+      "PL.FINANCE.INTEREST": {
+        "actual": "1197.61",
+        "budget": "1200",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.2",
+        "variance": "-2.39"
+      },
+      "PL.GROSS": {
+        "actual": "-163800.75",
+        "budget": "-160800",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.9",
+        "variance": "-3000.75"
+      },
+      "PL.OPEX": {
+        "actual": "116366.51",
+        "budget": "117504",
+        "favourable": true,
+        "material": false,
+        "percent": "-1.0",
+        "variance": "-1137.49"
+      },
+      "PL.OTHER_OP": {
+        "actual": "0",
+        "budget": "0",
+        "favourable": null,
+        "material": false,
+        "percent": null,
+        "variance": "0"
+      },
+      "PL.PBT": {
+        "actual": "-41736.63",
+        "budget": "-37596",
+        "favourable": true,
+        "material": true,
+        "percent": "-11.0",
+        "variance": "-4140.63"
+      },
+      "PL.PREMISES": {
+        "actual": "19889.91",
+        "budget": "20400",
+        "favourable": true,
+        "material": false,
+        "percent": "-2.5",
+        "variance": "-510.09"
+      },
+      "PL.PREMISES.RATES": {
+        "actual": "3835.14",
+        "budget": "3840",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.1",
+        "variance": "-4.86"
+      },
+      "PL.PREMISES.RENT": {
+        "actual": "13980.06",
+        "budget": "14400",
+        "favourable": true,
+        "material": false,
+        "percent": "-2.9",
+        "variance": "-419.94"
+      },
+      "PL.PREMISES.UTILITIES": {
+        "actual": "2074.71",
+        "budget": "2160",
+        "favourable": true,
+        "material": false,
+        "percent": "-3.9",
+        "variance": "-85.29"
+      },
+      "PL.PROFIT": {
+        "actual": "-41736.63",
+        "budget": "-37596",
+        "favourable": true,
+        "material": true,
+        "percent": "-11.0",
+        "variance": "-4140.63"
+      },
+      "PL.REV": {
+        "actual": "-280401.08",
+        "budget": "-270720",
+        "favourable": true,
+        "material": false,
+        "percent": "-3.6",
+        "variance": "-9681.08"
+      },
+      "PL.REV.GOODS": {
+        "actual": "-212569.75",
+        "budget": "-201600",
+        "favourable": true,
+        "material": true,
+        "percent": "-5.4",
+        "variance": "-10969.75"
+      },
+      "PL.REV.RETURNS": {
+        "actual": "2922.65",
+        "budget": "2880",
+        "favourable": false,
+        "material": false,
+        "percent": "1.5",
+        "variance": "42.65"
+      },
+      "PL.REV.SERVICES": {
+        "actual": "-70753.98",
+        "budget": "-72000",
+        "favourable": false,
+        "material": false,
+        "percent": "1.7",
+        "variance": "1246.02"
+      },
+      "PL.SELLING": {
+        "actual": "8178.09",
+        "budget": "8160",
+        "favourable": false,
+        "material": false,
+        "percent": "0.2",
+        "variance": "18.09"
+      },
+      "PL.SELLING.MARKETING": {
+        "actual": "5760.30",
+        "budget": "5760",
+        "favourable": false,
+        "material": false,
+        "percent": "0.0",
+        "variance": "0.30"
+      },
+      "PL.SELLING.TRAVEL": {
+        "actual": "2417.79",
+        "budget": "2400",
+        "favourable": false,
+        "material": false,
+        "percent": "0.7",
+        "variance": "17.79"
+      },
+      "PL.STAFF": {
+        "actual": "77614.11",
+        "budget": "78240",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.8",
+        "variance": "-625.89"
+      },
+      "PL.STAFF.PENSION": {
+        "actual": "3254.91",
+        "budget": "3360",
+        "favourable": true,
+        "material": false,
+        "percent": "-3.1",
+        "variance": "-105.09"
+      },
+      "PL.STAFF.SOCIAL": {
+        "actual": "7712.87",
+        "budget": "7680",
+        "favourable": false,
+        "material": false,
+        "percent": "0.4",
+        "variance": "32.87"
+      },
+      "PL.STAFF.WAGES": {
+        "actual": "66646.33",
+        "budget": "67200",
+        "favourable": true,
+        "material": false,
+        "percent": "-0.8",
+        "variance": "-553.67"
+      },
+      "PL.TAX": {
+        "actual": "0",
+        "budget": "0",
+        "favourable": null,
+        "material": false,
+        "percent": null,
+        "variance": "0"
+      }
+    }
+  },
+  "version": 1
+}

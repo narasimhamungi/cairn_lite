@@ -1,0 +1,41 @@
+Period,Nominal Code,Account Name,Debit,Credit
+OPENING,1200,Bank current account,9000.00,
+OPENING,1100,Trade debtors,15000.00,
+OPENING,3000,Ordinary shares,,100.00
+OPENING,3200,Profit and loss reserve,,23900.00
+2026-04,1200,Bank current account,7941.45,
+2026-04,1100,Trade debtors,,728.50
+2026-04,4000,Consultancy fees,,20973.53
+2026-04,5000,Subcontractor costs,6544.93,
+2026-04,7000,Directors salaries,6523.91,
+2026-04,7100,Business rates,691.74,
+2026-05,1200,Bank current account,9546.84,
+2026-05,1100,Trade debtors,,692.85
+2026-05,4000,Consultancy fees,,21976.78
+2026-05,5000,Subcontractor costs,6195.34,
+2026-05,7000,Directors salaries,6240.70,
+2026-05,7100,Business rates,686.75,
+2026-06,1200,Bank current account,8050.27,
+2026-06,1100,Trade debtors,,349.78
+2026-06,4000,Consultancy fees,,22203.16
+2026-06,5000,Subcontractor costs,7015.78,
+2026-06,7000,Directors salaries,6728.97,
+2026-06,7100,Business rates,757.92,
+2026-07,1200,Bank current account,5722.45,
+2026-07,1100,Trade debtors,665.10,
+2026-07,4000,Consultancy fees,,18999.34
+2026-07,5000,Subcontractor costs,6179.04,
+2026-07,7000,Directors salaries,5824.49,
+2026-07,7100,Business rates,608.26,
+2026-08,1200,Bank current account,5758.16,
+2026-08,1100,Trade debtors,,226.36
+2026-08,4000,Consultancy fees,,18254.39
+2026-08,5000,Subcontractor costs,6621.60,
+2026-08,7000,Directors salaries,5464.19,
+2026-08,7100,Business rates,636.80,
+2026-09,1200,Bank current account,8382.49,
+2026-09,1100,Trade debtors,1297.47,
+2026-09,4000,Consultancy fees,,23683.33
+2026-09,5000,Subcontractor costs,7059.66,
+2026-09,7000,Directors salaries,6194.59,
+2026-09,7100,Business rates,749.12,

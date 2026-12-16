@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "cairn_core": "0.1.0",
+  "code": "4ff17914a3652024a0cea1f3fbb2482ff3022fa3976d941db00484bb4a449046",
+  "inputs": {
+    "budget.csv": "25ed207cbb807b44ac2024ae322a5e50f8790940ba531b68bac2d408ecf65a90",
+    "decisions.csv": "f27265fc7ee09057879a6ce59a9820bf4078a91a34c240973ee7971baf1a9801",
+    "prior.csv": "89d3c0471ef30b0654b5c15f27ef8b3bc61bb325c58b993b06245823171e251f",
+    "run.toml": "1310fa60e89dd448b5299dfab8c259d97f3df7953e8f82353620952441b9ff56",
+    "trial_balance.csv": "0d6bb35408792889bc20d1c100de525a50fb6dbe9569196ce16f6f4f2bd86847"
+  },
+  "outputs": {
+    "mapping.csv": "e7c401589bfb2c4a2811a40beae9a51de4172ca8863a70d41fb580d82cee5455",
+    "pack.html": "c91be9a42458cd96c518074b2e485fd088675950fa248cde1bbe87fbf4d5eb75",
+    "pack.pdf": "ac553a07ec3076eaf930c331f7e7a89a247a1f60dec7f7eda3800fae9f39a284",
+    "pack.xlsx": "989cc69a5a080d6aad18b75e5b961a509ac9b187cd8a428f7f8d5ba4ea31320f",
+    "results.json": "8ec08f26288e45bd06a4a68ae62d3b7f322e9bfed5838dc2540b381513bd0a1e"
+  }
+}

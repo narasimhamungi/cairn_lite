@@ -1,0 +1,6 @@
+
+# Third-party datasets used for local testing; not ours to redistribute.
+local-data/
+
+# Local tool settings.
+.claude/

@@ -1,0 +1,35 @@
+[company]
+name = "Larkspur Components Ltd"
+currency = "GBP"
+
+[periods]
+first = "2026-04"
+reporting = "2026-09"
+
+[materiality]
+variance_amount = "2500"
+variance_percent = "5"
+mapping_amount = "25000"
+management_tolerance = "1"
+
+[review]
+decisions = "decisions.csv"
+prepared_by = "Sam Patel"
+approved_by = "Jo Okafor"
+closing = "closing.csv"
+adjustments = "adjustments.csv"
+management = "management.csv"
+previous = "previous.json"
+
+[[actuals]]
+file = "trial_balance.csv"
+ledger = "main"
+entity = "SME"
+control_rows = 177
+control_debits = "466184.72"
+
+[budget]
+file = "budget.csv"
+ledger = "main"
+entity = "SME"
+locked_sha256 = "2892b53f4f4973b917d372c252280bbb618409d90f6b4efea41dbe51136b2202"

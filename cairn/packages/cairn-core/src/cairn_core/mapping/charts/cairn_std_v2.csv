@@ -1,0 +1,129 @@
+line_code,name,uk_name,statement,line_type,natural_sign,parent,is_total,is_postable
+PL.PROFIT,Profit for the period,,PL,total,-1,,1,0
+PL.PBT,Profit before tax,,PL,total,-1,PL.PROFIT,1,0
+PL.EBIT,Operating profit,,PL,total,-1,PL.PBT,1,0
+PL.GROSS,Gross profit,,PL,total,-1,PL.EBIT,1,0
+PL.REV,Revenue,Turnover,PL,total,-1,PL.GROSS,1,0
+PL.REV.GOODS,Sale of goods,,PL,revenue,-1,PL.REV,0,1
+PL.REV.SERVICES,Rendering of services,,PL,revenue,-1,PL.REV,0,1
+PL.REV.RECURRING,Subscription and recurring revenue,,PL,revenue,-1,PL.REV,0,1
+PL.REV.OTHER,Other revenue,Other sales,PL,revenue,-1,PL.REV,0,1
+PL.REV.RETURNS,Returns and discounts allowed,,PL,revenue,1,PL.REV,0,1
+PL.COGS,Cost of sales,,PL,total,1,PL.GROSS,1,0
+PL.COGS.MATERIALS,Materials and goods purchased,Purchases,PL,cogs,1,PL.COGS,0,1
+PL.COGS.LABOUR,Direct labour,,PL,cogs,1,PL.COGS,0,1
+PL.COGS.SUBCONTRACT,Subcontractors,,PL,cogs,1,PL.COGS,0,1
+PL.COGS.FREIGHT,Freight and carriage inwards,Carriage inwards,PL,cogs,1,PL.COGS,0,1
+PL.COGS.STOCK,Inventory movement,Stock movement,PL,cogs,1,PL.COGS,0,1
+PL.COGS.DISCOUNTS,Purchase discounts received,,PL,cogs,-1,PL.COGS,0,1
+PL.COGS.OTHER,Other direct costs,,PL,cogs,1,PL.COGS,0,1
+PL.OPEX,Operating expenses,Overheads,PL,total,1,PL.EBIT,1,0
+PL.STAFF,Staff costs,,PL,total,1,PL.OPEX,1,0
+PL.STAFF.WAGES,Wages and salaries,,PL,opex,1,PL.STAFF,0,1
+PL.STAFF.SOCIAL,Employer social security,Employer's National Insurance,PL,opex,1,PL.STAFF,0,1
+PL.STAFF.PENSION,Pension costs,,PL,opex,1,PL.STAFF,0,1
+PL.STAFF.DIRECTORS,Directors' remuneration,,PL,opex,1,PL.STAFF,0,1
+PL.STAFF.BENEFITS,Staff benefits and welfare,,PL,opex,1,PL.STAFF,0,1
+PL.STAFF.RECRUITMENT,Recruitment,,PL,opex,1,PL.STAFF,0,1
+PL.STAFF.TRAINING,Training,,PL,opex,1,PL.STAFF,0,1
+PL.PREMISES,Premises costs,,PL,total,1,PL.OPEX,1,0
+PL.PREMISES.RENT,Rent,,PL,opex,1,PL.PREMISES,0,1
+PL.PREMISES.RATES,Property taxes,Business rates,PL,opex,1,PL.PREMISES,0,1
+PL.PREMISES.UTILITIES,Utilities,Light and heat,PL,opex,1,PL.PREMISES,0,1
+PL.PREMISES.REPAIRS,Repairs and maintenance,,PL,opex,1,PL.PREMISES,0,1
+PL.PREMISES.CLEANING,Cleaning and waste,,PL,opex,1,PL.PREMISES,0,1
+PL.SELLING,Selling and distribution,,PL,total,1,PL.OPEX,1,0
+PL.SELLING.MARKETING,Advertising and marketing,,PL,opex,1,PL.SELLING,0,1
+PL.SELLING.COMMISSION,Sales commission,,PL,opex,1,PL.SELLING,0,1
+PL.SELLING.DELIVERY,Distribution and carriage outwards,Carriage outwards,PL,opex,1,PL.SELLING,0,1
+PL.SELLING.TRAVEL,Travel and subsistence,,PL,opex,1,PL.SELLING,0,1
+PL.SELLING.VEHICLES,Motor vehicle costs,,PL,opex,1,PL.SELLING,0,1
+PL.SELLING.ENTERTAINING,Entertaining,,PL,opex,1,PL.SELLING,0,1
+PL.ADMIN,Administrative expenses,,PL,total,1,PL.OPEX,1,0
+PL.ADMIN.OFFICE,Office costs and stationery,"Printing, postage and stationery",PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.TELECOM,Telephone and internet,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.IT,IT and software,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.LEGAL,Legal and professional fees,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.AUDIT,Audit and accountancy fees,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.INSURANCE,Insurance,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.BANK,Bank charges,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.SUBSCRIPTIONS,Subscriptions and memberships,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.BAD_DEBT,Bad and doubtful debts,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.DONATIONS,Charitable donations,,PL,opex,1,PL.ADMIN,0,1
+PL.ADMIN.OTHER,Sundry expenses,,PL,opex,1,PL.ADMIN,0,1
+PL.RND,Research and development,,PL,opex,1,PL.OPEX,0,1
+PL.DA,Depreciation and amortisation,,PL,total,1,PL.EBIT,1,0
+PL.DA.DEPRECIATION,Depreciation,,PL,opex,1,PL.DA,0,1
+PL.DA.AMORTISATION,Amortisation,,PL,opex,1,PL.DA,0,1
+PL.DA.IMPAIRMENT,Impairment,,PL,opex,1,PL.DA,0,1
+PL.OTHER_OP,Other operating income and expense,,PL,total,-1,PL.EBIT,1,0
+PL.OTHER_OP.INCOME,Other operating income,,PL,other_income,-1,PL.OTHER_OP,0,1
+PL.OTHER_OP.RENT,Rent received,,PL,other_income,-1,PL.OTHER_OP,0,1
+PL.OTHER_OP.GRANTS,Grants received,,PL,other_income,-1,PL.OTHER_OP,0,1
+PL.OTHER_OP.DISPOSALS,Gain or loss on disposals,,PL,other_income,-1,PL.OTHER_OP,0,1
+PL.OTHER_OP.FX,Exchange gains and losses,,PL,other_income,-1,PL.OTHER_OP,0,1
+PL.NON_OP,Other non-operating income and expense,,PL,other_income,-1,PL.PBT,0,1
+PL.FINANCE,Net finance costs,,PL,total,1,PL.PBT,1,0
+PL.FINANCE.INCOME,Interest receivable,,PL,other_income,-1,PL.FINANCE,0,1
+PL.FINANCE.INVESTMENT_INCOME,Investment income,Income from investments,PL,other_income,-1,PL.FINANCE,0,1
+PL.FINANCE.INTEREST,Interest payable,,PL,opex,1,PL.FINANCE,0,1
+PL.FINANCE.LEASES,Lease interest,,PL,opex,1,PL.FINANCE,0,1
+PL.TAX,Tax,,PL,total,1,PL.PROFIT,1,0
+PL.TAX.CURRENT,Current tax,Corporation tax,PL,tax,1,PL.TAX,0,1
+PL.TAX.DEFERRED,Deferred tax charge,,PL,tax,1,PL.TAX,0,1
+BS.NET_ASSETS,Net assets,,BS,total,1,,1,0
+BS.ASSETS,Total assets,,BS,total,1,BS.NET_ASSETS,1,0
+BS.NCA,Non-current assets,Fixed assets,BS,total,1,BS.ASSETS,1,0
+BS.NCA.INTANGIBLE,Intangible assets at cost,,BS,asset,1,BS.NCA,0,1
+BS.NCA.INTANGIBLE_AMORT,Accumulated amortisation,,BS,asset,-1,BS.NCA,0,1
+BS.NCA.PPE,"Property, plant and equipment, net",,BS,asset,1,BS.NCA,0,1
+BS.NCA.PROPERTY,Land and buildings at cost,Freehold and leasehold property,BS,asset,1,BS.NCA,0,1
+BS.NCA.PLANT,Plant and machinery at cost,,BS,asset,1,BS.NCA,0,1
+BS.NCA.FIXTURES,Fixtures and equipment at cost,Fixtures and fittings,BS,asset,1,BS.NCA,0,1
+BS.NCA.VEHICLES,Motor vehicles at cost,,BS,asset,1,BS.NCA,0,1
+BS.NCA.ACC_DEPRECIATION,Accumulated depreciation,,BS,asset,-1,BS.NCA,0,1
+BS.NCA.RIGHT_OF_USE,Right-of-use assets,,BS,asset,1,BS.NCA,0,1
+BS.NCA.INVESTMENTS,Investments,,BS,asset,1,BS.NCA,0,1
+BS.NCA.DEFERRED_TAX,Deferred tax assets,,BS,asset,1,BS.NCA,0,1
+BS.NCA.OTHER,Other non-current assets,,BS,asset,1,BS.NCA,0,1
+BS.CA,Current assets,,BS,total,1,BS.ASSETS,1,0
+BS.CA.INVENTORY,Inventories,Stock,BS,asset,1,BS.CA,0,1
+BS.CA.RECEIVABLES,Trade receivables,Trade debtors,BS,asset,1,BS.CA,0,1
+BS.CA.BAD_DEBT_PROVISION,Provision for doubtful debts,,BS,asset,-1,BS.CA,0,1
+BS.CA.PREPAYMENTS,Prepayments,,BS,asset,1,BS.CA,0,1
+BS.CA.ACCRUED_INCOME,Accrued income,,BS,asset,1,BS.CA,0,1
+BS.CA.OTHER_RECEIVABLES,Other receivables,Other debtors,BS,asset,1,BS.CA,0,1
+BS.CA.DIRECTOR_LOANS,Loans to directors,,BS,asset,1,BS.CA,0,1
+BS.CA.TAX_RECEIVABLE,Tax receivable,,BS,asset,1,BS.CA,0,1
+BS.CA.INVESTMENTS,Current asset investments,,BS,asset,1,BS.CA,0,1
+BS.CA.BANK,Cash at bank,,BS,asset,1,BS.CA,0,1
+BS.CA.CASH,Cash in hand,Petty cash,BS,asset,1,BS.CA,0,1
+BS.LIABILITIES,Total liabilities,,BS,total,-1,BS.NET_ASSETS,1,0
+BS.CL,Current liabilities,Creditors due within one year,BS,total,-1,BS.LIABILITIES,1,0
+BS.CL.PAYABLES,Trade payables,Trade creditors,BS,liability,-1,BS.CL,0,1
+BS.CL.ACCRUALS,Accruals,,BS,liability,-1,BS.CL,0,1
+BS.CL.DEFERRED_INCOME,Deferred income,,BS,liability,-1,BS.CL,0,1
+BS.CL.VAT,Sales tax payable,VAT,BS,liability,-1,BS.CL,0,1
+BS.CL.PAYROLL_TAX,Payroll taxes payable,PAYE and National Insurance,BS,liability,-1,BS.CL,0,1
+BS.CL.PAYROLL,Net wages payable,,BS,liability,-1,BS.CL,0,1
+BS.CL.PENSION,Pension contributions payable,,BS,liability,-1,BS.CL,0,1
+BS.CL.CORPORATION_TAX,Income tax payable,Corporation tax payable,BS,liability,-1,BS.CL,0,1
+BS.CL.OVERDRAFT,Bank overdrafts,,BS,liability,-1,BS.CL,0,1
+BS.CL.BORROWINGS,Borrowings due within one year,,BS,liability,-1,BS.CL,0,1
+BS.CL.LEASES,Lease liabilities due within one year,,BS,liability,-1,BS.CL,0,1
+BS.CL.DIRECTOR_LOANS,Loans from directors,,BS,liability,-1,BS.CL,0,1
+BS.CL.DIVIDENDS,Dividends payable,,BS,liability,-1,BS.CL,0,1
+BS.CL.OTHER,Other current liabilities,Other creditors,BS,liability,-1,BS.CL,0,1
+BS.CL.SUSPENSE,Suspense and mispostings,,BS,liability,-1,BS.CL,0,1
+BS.NCL,Non-current liabilities,Creditors due after one year,BS,total,-1,BS.LIABILITIES,1,0
+BS.NCL.BORROWINGS,Borrowings due after one year,,BS,liability,-1,BS.NCL,0,1
+BS.NCL.LEASES,Lease liabilities due after one year,,BS,liability,-1,BS.NCL,0,1
+BS.NCL.DEFERRED_TAX,Deferred tax liabilities,,BS,liability,-1,BS.NCL,0,1
+BS.NCL.PROVISIONS,Provisions,,BS,liability,-1,BS.NCL,0,1
+BS.NCL.OTHER,Other non-current liabilities,Other creditors due after one year,BS,liability,-1,BS.NCL,0,1
+BS.EQUITY,Equity,Capital and reserves,BS,total,-1,,1,0
+BS.EQUITY.SHARE_CAPITAL,Share capital,,BS,equity,-1,BS.EQUITY,0,1
+BS.EQUITY.SHARE_PREMIUM,Share premium,,BS,equity,-1,BS.EQUITY,0,1
+BS.EQUITY.RETAINED,Retained earnings,Profit and loss reserve,BS,equity,-1,BS.EQUITY,0,1
+BS.EQUITY.OTHER,Other reserves,,BS,equity,-1,BS.EQUITY,0,1
+BS.EQUITY.DIVIDENDS,Dividends paid,,BS,equity,1,BS.EQUITY,0,1

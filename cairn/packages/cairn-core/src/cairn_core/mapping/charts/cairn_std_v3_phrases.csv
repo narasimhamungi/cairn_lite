@@ -1,0 +1,106 @@
+line_code,phrases
+PL.REV.GOODS,sales;sale;sales of goods;product sales;goods sold
+PL.REV.SERVICES,fee income;service income;services income;consultancy income;consulting income;service revenue;fees received
+PL.REV.RECURRING,subscription income;subscription revenue;recurring revenue;licence income;license income
+PL.REV.OTHER,other sales;sundry sales;miscellaneous sales
+PL.REV.RETURNS,sales returns;returns inwards;discounts allowed;sales discounts;rebates allowed;sales return;returns;returns and allowances;sales returns and allowances
+PL.COGS.MATERIALS,purchases;materials;materials purchased;raw materials;cost of goods;goods for resale
+PL.COGS.LABOUR,direct labour;productive labour;direct wages
+PL.COGS.SUBCONTRACT,subcontractors;subcontractor;sub contractors;subcontract
+PL.COGS.FREIGHT,carriage inwards;freight in;freight inwards
+PL.COGS.STOCK,stock movement;opening stock;closing stock;change in stock;inventory movement;change in inventory
+PL.COGS.DISCOUNTS,discounts received;purchase discounts
+PL.COGS.OTHER,cost of sales;direct costs;direct expenses;other direct costs;cost of goods sold;cost of revenue;cost of revenues;cost of products sold
+PL.STAFF.WAGES,wages;salaries;salary;wages and salaries;gross wages
+PL.STAFF.SOCIAL,employer's national insurance;employers national insurance;employers ni;employer's nic;employers nic;national insurance;social security
+PL.STAFF.PENSION,pension;pensions;pension costs
+PL.STAFF.DIRECTORS,directors remuneration;director's remuneration;directors salaries;directors fees
+PL.STAFF.BENEFITS,staff welfare;staff benefits;benefits in kind;health insurance
+PL.STAFF.RECRUITMENT,recruitment;recruitment fees
+PL.STAFF.TRAINING,training;staff training
+PL.PREMISES.RENT,rent;rent payable;office rent;premises rent;rent paid
+PL.PREMISES.RATES,rates;business rates;council tax
+PL.PREMISES.UTILITIES,light and heat;heat and light;electricity;gas;utilities;water rates;water
+PL.PREMISES.REPAIRS,repairs;repairs and maintenance;maintenance;repairs and renewals
+PL.PREMISES.CLEANING,cleaning;waste;waste disposal
+PL.SELLING.MARKETING,advertising;marketing;promotion;advertising and marketing;advertisements;advertisement;marketing expenses
+PL.SELLING.COMMISSION,commission;commissions;sales commission;commission paid
+PL.SELLING.DELIVERY,carriage;carriage outwards;distribution costs;delivery;couriers
+PL.SELLING.TRAVEL,travel;travelling;subsistence;travel and subsistence;hotels
+PL.SELLING.VEHICLES,motor expenses;motor vehicle expenses;motor vehicles;motor vehicle;vehicle running costs;fuel;petrol;car expenses;mileage
+PL.SELLING.ENTERTAINING,entertaining;entertainment;client entertaining
+PL.ADMIN.OFFICE,printing;postage;stationery;office costs;office supplies;printing postage and stationery
+PL.ADMIN.TELECOM,telephone;telephones;internet;mobile phones;broadband;telephone and internet
+PL.ADMIN.IT,computer costs;software;it costs;it support;hosting;computer software
+PL.ADMIN.LEGAL,legal fees;professional fees;legal and professional;consultancy fees;solicitors;professional services;legal and professional fees
+PL.ADMIN.AUDIT,audit fees;audit;accountancy;accountancy fees;bookkeeping
+PL.ADMIN.INSURANCE,insurance;insurances
+PL.ADMIN.BANK,bank charges;bank fees;card fees;merchant fees;credit card charges
+PL.ADMIN.SUBSCRIPTIONS,subscriptions;memberships;subscriptions and memberships
+PL.ADMIN.BAD_DEBT,bad debts;bad debt;doubtful debts;bad debts written off;bad debt write off;doubtful;write off;written off
+PL.ADMIN.DONATIONS,donations;charitable donations
+PL.ADMIN.OTHER,sundry expenses;general expenses;miscellaneous expenses;sundries;other expenses;other operating expenses
+PL.RND,research and development;research;development costs
+PL.DA.DEPRECIATION,depreciation;depreciation charge;depn;dep n;dep
+PL.DA.AMORTISATION,amortisation;amortization;amortisation of intangible assets;amortization of intangible assets;amortisation of intangibles;amortization of intangibles;amortization expense
+PL.DA.IMPAIRMENT,impairment;write off;written off
+PL.OTHER_OP.INCOME,other income;sundry income;miscellaneous income;commission received;commissions received;royalties received;insurance claims
+PL.OTHER_OP.RENT,rent received;rental income;rent receivable
+PL.OTHER_OP.GRANTS,grants;grant income;grants received;government grants
+PL.OTHER_OP.DISPOSALS,profit on disposal;loss on disposal;gain on disposal;disposals;sale of asset;sale of assets;sales of asset;sales of assets;gain on sale;loss on sale;gain or loss on disposal;disposal of assets;disposal of fixed assets
+PL.OTHER_OP.FX,exchange gains;exchange losses;foreign exchange;exchange differences;currency gains;currency losses;exchange gain;exchange loss;exchange gain loss;exchange loss gain;foreign exchange gain;foreign exchange loss
+PL.NON_OP,other income expense net;other income expense;other expense income;other expense income net;non operating income;non operating expense;non operating expenses;nonoperating income;nonoperating expense;other non operating;other nonoperating
+PL.FINANCE.INCOME,interest;interest received;interest receivable;bank interest received;deposit interest;bank interest;interest income;investment interest
+PL.FINANCE.INVESTMENT_INCOME,dividends received;dividend income;investment income;income from investments
+PL.FINANCE.INTEREST,interest;interest paid;interest payable;loan interest;bank interest;overdraft interest;interest charges;interest expense;interest expense net;net interest expense;interest on borrowings;interest on debt
+PL.FINANCE.LEASES,lease interest;finance lease interest;hire purchase interest;hp interest
+PL.TAX.CURRENT,corporation tax;current tax;tax charge;income taxes;income tax;income tax expense;provision for income taxes;taxation;tax expense
+PL.TAX.DEFERRED,deferred tax;deferred tax charge
+BS.NCA.INTANGIBLE,goodwill;intangible assets;intangibles;patents;trademarks;patents and trademarks;other intangibles
+BS.NCA.INTANGIBLE_AMORT,amortisation;amortization;accumulated amortisation;accumulated amortization;impairment;write off;written off;accumulated amortisation of intangible assets;accumulated amortization of intangible assets
+BS.NCA.PPE,property plant and equipment;property plant and equipment net;net property plant and equipment;property plant equipment;ppe;pp e;fixed assets;tangible fixed assets;tangible assets;net fixed assets
+BS.NCA.PROPERTY,freehold property;leasehold property;land and buildings;property;buildings;leasehold improvements
+BS.NCA.PLANT,plant and machinery;plant;machinery
+BS.NCA.FIXTURES,fixtures and fittings;furniture and fixtures;office equipment;fixtures;fittings;furniture;computer equipment;equipment
+BS.NCA.VEHICLES,motor vehicles;motor vehicle;vehicles
+BS.NCA.ACC_DEPRECIATION,depreciation;accumulated depreciation;provision for depreciation;depreciation provision;depn;dep n;dep;acc dep;accum dep;accum depn;accum;accumulated;provision;impairment
+BS.NCA.RIGHT_OF_USE,right of use;right of use assets
+BS.NCA.INVESTMENTS,investments;investment;shares in subsidiaries
+BS.NCA.DEFERRED_TAX,deferred tax;deferred tax asset;deferred tax assets;deferred income taxes;deferred income tax;deferred income tax asset;deferred income tax assets;deferred income taxes asset
+BS.NCA.OTHER,other fixed assets;other non current assets;long term deposits
+BS.CA.INVENTORY,stock;stocks;inventory;inventories;finished goods;work in progress
+BS.CA.RECEIVABLES,debtors;trade debtors;debtors control;sales ledger control;accounts receivable;receivables;trade receivables
+BS.CA.BAD_DEBT_PROVISION,provision for doubtful debts;bad debt provision;doubtful debt provision;allowance for doubtful debts;provision for bad debts;provision;doubtful;allowance for bad debt;allowance for bad debts;allowance for doubtful accounts;allowance for credit losses
+BS.CA.PREPAYMENTS,prepayments;prepayment;prepaid expenses;prepaid expenses and other;prepaid expenses and other current assets;prepaids
+BS.CA.ACCRUED_INCOME,accrued income
+BS.CA.OTHER_RECEIVABLES,other debtors;sundry debtors;other receivables;deposits paid;interest receivable;dividend receivable;dividends receivable
+BS.CA.DIRECTOR_LOANS,loans to directors;directors loan account;director's loan account
+BS.CA.TAX_RECEIVABLE,vat refund;corporation tax repayable;tax recoverable
+BS.CA.INVESTMENTS,investments;investment;short term investments;current asset investments;money market deposits;securities;marketable securities;short term securities
+BS.CA.BANK,bank;bank current account;current account;deposit account;bank deposit;savings account;building society;cash at bank
+BS.CA.CASH,cash;petty cash;cash in hand
+BS.CL.PAYABLES,creditors;trade creditors;creditors control;purchase ledger control;accounts payable;payables;trade payables
+BS.CL.ACCRUALS,accruals;accrual;accrued expenses;accrued liabilities;accrued interest;interest payable;accrued compensation
+BS.CL.DEFERRED_INCOME,deferred income;deferred revenue;income in advance;receipts in advance
+BS.CL.VAT,vat;sales tax;purchase tax;vat control;vat liability;output vat;input vat
+BS.CL.PAYROLL_TAX,paye;paye and nic;paye and national insurance;national insurance;nic;taxation and social security;other taxation and social security
+BS.CL.PAYROLL,net wages;wages control;salaries control;net pay
+BS.CL.PENSION,pensions payable;pension creditor;pension liability;pension contributions payable
+BS.CL.CORPORATION_TAX,corporation tax;corporation tax payable;tax payable;income taxes payable;income tax payable;accrued income taxes;accrued income tax;taxes payable;accrued taxes
+BS.CL.OVERDRAFT,bank overdraft;overdraft;overdrafts
+BS.CL.BORROWINGS,bank loan;loan;loans;short term loan;short term debt;short term borrowings;current portion of long term debt;current maturities of long term debt;current installments of long term debt;notes payable;commercial paper;borrowings
+BS.CL.LEASES,hire purchase;finance lease;lease liability;lease liabilities
+BS.CL.DIRECTOR_LOANS,directors loan account;director's loan account;loans from directors
+BS.CL.DIVIDENDS,dividends payable;dividend payable
+BS.CL.OTHER,other creditors;sundry creditors;credit card;credit cards;other liabilities
+BS.CL.SUSPENSE,suspense;suspense account;mispostings;misposting
+BS.NCL.BORROWINGS,bank loan;loan;loans;long term loan;mortgage;long term debt;long term borrowings;long term obligations;senior notes;borrowings
+BS.NCL.LEASES,hire purchase;finance lease;lease liability;lease liabilities
+BS.NCL.DEFERRED_TAX,deferred tax;deferred tax liability;deferred tax provision;deferred income taxes;deferred income tax;deferred income tax liability;deferred income tax liabilities;deferred income taxes liability
+BS.NCL.PROVISIONS,provisions;provision;dilapidations
+BS.NCL.OTHER,other long term liabilities;other non current liabilities;long term creditors
+BS.EQUITY.SHARE_CAPITAL,share capital;ordinary shares;called up share capital;preference shares;common stock;capital stock;preferred stock;common shares
+BS.EQUITY.SHARE_PREMIUM,share premium;additional paid in capital;paid in capital;capital in excess of par value
+BS.EQUITY.RETAINED,retained earnings;profit and loss account;profit and loss reserve;retained profit;accumulated profits;accumulated deficit
+BS.EQUITY.OTHER,other reserves;revaluation reserve;capital reserve;treasury stock;treasury shares;accumulated other comprehensive income;accumulated other comprehensive loss;accumulated other comprehensive income loss
+BS.EQUITY.DIVIDENDS,dividends;dividend;dividends paid;interim dividend;final dividend
